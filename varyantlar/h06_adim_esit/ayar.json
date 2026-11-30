@@ -1,0 +1,21 @@
+{
+  "_aciklama": "Kart H06 (hipotezler/H06.md) 'Degisen tek sey': adim-esit cizelge, IKI KOLA BIRDEN (AST-P ve H02). Kopruye yalniz --ayar ile verilir (rakip_kos.py AYAR_IZINLI); tarif uzerinden onbellek imzasina girer. 25-ep kollarinda --ayar YOK (H00-k4 / H02 tarifi birebir).",
+  "ayar": {
+    "n-epochs": 170,
+    "lrscheduler_start": 34,
+    "lrscheduler_step": 7
+  },
+  "komut_parcasi": ["--ayar", "n-epochs=170", "--ayar", "lrscheduler_start=34", "--ayar", "lrscheduler_step=7"],
+  "ebeveyn_tarif": {"n-epochs": 25, "lrscheduler_start": 5, "lrscheduler_step": 1, "lrscheduler_decay": 0.85,
+                    "kaynak": "egs/esc50/run_esc.sh @31088be (rakip_kos.py TARIF)"},
+  "beklenen": {
+    "adim_per_epoch_k4": 5,
+    "adim_toplam_SE": 850,
+    "adim_toplam_25": 125,
+    "bozunma_sayisi": 20,
+    "lr_ep35_SE": 8.5e-06,
+    "lr_son_epoch": 3.8759531e-07,
+    "lr_toleransi_goreli": 0.01,
+    "kaynak": "kart H06 Mekanik DUR satiri; dogrulama: cizelge_kontrol.py (yerel CPU, pinli traintest.py ifadesiyle)"
+  }
+}

@@ -1,0 +1,6 @@
+tur,oturum,kuyruklar,kartlar,delta_puan,karar,kuyruk_sa,oturum_sa_kurulum_dahil,kurulum_kaynagi,butceye_dahil,kumulatif_butce_sa_20_uzerinden
+K3,k3 (oturum 1 + v2),"k3-baseline, k3-baseline-v2","baseline replikasyon (AST-P tam veri, 3x5-fold)",acc_ast_protokol 0.952 (lit 0.956),YESIL,4.881,4.9,gunluk butce sayaci (oturum1 ~0.1 + v2 4.83),hayir (butce disi),
+K4-0 + K4-1,k4-tur01,"tur0, tur1, tur1-h02","H00 taban (k4/8/16, P, E); H01; H02; H03",H02 +3.92 (n=3); H01 -1.25 (n=2); H03 +0.125 (n=2),H02 TUT; H01/H03 YETERSIZ,2.942,3.4,gunluk butce sayaci,evet,3.4
+K4-2,k4-tur2,"tur2-kapanis, tur2-h04, tur2-h05, tur1-n5-h03",H01/H03 kapanis; H02 n=5; H04; H05,H02 +3.60 (n=5); H01 -1.00; H03 +0.10; H04 -28.60 vs H02; H05 -0.50 vs H02,H02 TUT teyit; H01/H03/H04/H05 OLDUR,1.39,1.85,gunluk butce sayaci,evet,5.25
+K5-A,k5 oturum A,k5-A,"AST-P vs H02, k=16 (test)",D16 +2.78,GECTI,4.763,5.213,kuyruk duvar (baslat->KUYRUK.done) + K5-final §8 kurulum payi 0.45 sa,evet,10.46
+K5-B,k5 oturum B,k5-B,"AST-P vs H02, k=4 ve k=8 (test)",D4 +8.23; D8 +4.40,GECTI / GECTI,6.139,6.489,kuyruk duvar (baslat->KUYRUK.done) + K5-final §8 kurulum payi 0.35 sa,evet,16.95

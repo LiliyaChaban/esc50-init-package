@@ -1,0 +1,72 @@
+{
+ "imzalar": {
+  "H00_s0": "1dd202d5a29a922d",
+  "H02_s0": "1241f6122def74b4",
+  "H02_as2m_s0": "1241f6122def74b4",
+  "H04_s0": "41ad89b1a7499a73",
+  "H05_s0": "749adefc140af52b",
+  "H00_s3": "cbbddd0c7f295f10",
+  "H02_s3": "9063a449a6ed54d7",
+  "H02_as2m_s3": "9063a449a6ed54d7",
+  "H04_s3": "35f389a240d56dbe",
+  "H05_s3": "2863705fcddfdf22"
+ },
+ "denetimler": [
+  {
+   "denetim": "s0: H02/H04/H05 imzalari farkli",
+   "sonuc": "GECTI",
+   "ayrinti": "{'H02': '1241f6122def74b4', 'H04': '41ad89b1a7499a73', 'H05': '749adefc140af52b'}"
+  },
+  {
+   "denetim": "s0: H02 vars. = H02 --eat-norm as2m",
+   "sonuc": "GECTI",
+   "ayrinti": ""
+  },
+  {
+   "denetim": "s0: H04 imzasi SSL ckpt parmak izi/sha256'sini tasir",
+   "sonuc": "GECTI",
+   "ayrinti": "c6069fb35e47f29a / 8623072d09aac4f3"
+  },
+  {
+   "denetim": "s0: H05 imzasi esc50 normalizasyonunu tasir",
+   "sonuc": "GECTI",
+   "ayrinti": "tarif -6.627/5.359, varyant_girdi.eat_norm=esc50"
+  },
+  {
+   "denetim": "s3: H02/H04/H05 imzalari farkli",
+   "sonuc": "GECTI",
+   "ayrinti": "{'H02': '9063a449a6ed54d7', 'H04': '35f389a240d56dbe', 'H05': '2863705fcddfdf22'}"
+  },
+  {
+   "denetim": "s3: H02 vars. = H02 --eat-norm as2m",
+   "sonuc": "GECTI",
+   "ayrinti": ""
+  },
+  {
+   "denetim": "s3: H04 imzasi SSL ckpt parmak izi/sha256'sini tasir",
+   "sonuc": "GECTI",
+   "ayrinti": "c6069fb35e47f29a / 8623072d09aac4f3"
+  },
+  {
+   "denetim": "s3: H05 imzasi esc50 normalizasyonunu tasir",
+   "sonuc": "GECTI",
+   "ayrinti": "tarif -6.627/5.359, varyant_girdi.eat_norm=esc50"
+  },
+  {
+   "denetim": "geriye uyum H02 s0: imza kaynagi tur01 ile yalniz audio16/resample'da farkli; Kaggle degeriyle hash = 989a39e1aeac7865",
+   "sonuc": "GECTI",
+   "ayrinti": "farkli alanlar ['audio16', 'resample']; hash 989a39e1aeac7865"
+  },
+  {
+   "denetim": "geriye uyum H00 s0: imza kaynagi tur01 ile yalniz audio16/resample'da farkli; Kaggle degeriyle hash = 3866ac0582004d8a",
+   "sonuc": "GECTI",
+   "ayrinti": "farkli alanlar ['audio16', 'resample']; hash 3866ac0582004d8a"
+  },
+  {
+   "denetim": "geriye uyum H00 s3: imza kaynagi tur01 ile yalniz audio16/resample'da farkli; Kaggle degeriyle hash = 17d6e4d8526d4d0a",
+   "sonuc": "GECTI",
+   "ayrinti": "farkli alanlar ['audio16', 'resample']; hash 17d6e4d8526d4d0a"
+  }
+ ],
+ "karar": "GECTI"
+}

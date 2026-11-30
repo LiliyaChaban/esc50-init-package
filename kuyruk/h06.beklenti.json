@@ -1,0 +1,644 @@
+{
+  "_aciklama": "ON-KAYIT (2026-10-09, deney-yurutucu; kart hipotezler/H06.md — TEST SONRASI TANISAL KONTROL; kuyruk h06 BASLATILMADAN once yazildi, kosum sonrasi DEGISTIRILMEZ; hash hipotezler/ONKAYIT-H06.sha256). Metrik val_acc_son_epoch (dev ic-val fold4, son epoch; secim yok). KAPILAR YALNIZ MEKANIKTIR: kart 'Yonlu kapi yoktur, cunku sonuca bakarak durdurmak yorum cercevesini bozar' -> yon_vs/tavan kurali YOK; aralik kurallari yalniz kurulum/sizinti uc sinirlari (kartin INCELE esikleri 0.920/0.949, DSE, C kapida degil scripts/h06_yorum.py'de). Asamalar: 1 duman (iki SE kolu, s0, 2 ep) -> 2 on-ucus = AST-P-SE s0 TAM (gercek veri noktasi; cizelge/adim/lr/bellek mekanik kapisi) -> 3 tam (10 satir; son asama: kuyruk kapida sinamaz, yalniz kayit; gecerlilik + etiket h06_yorum.py).",
+  "metrik": "val_acc_son_epoch",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — H06-ASTP-k4-ae-duman + H06-H02-k4-ae-duman, dev k4 s0, 2 ep (--duman n-epochs'u 2'ye indirir; lrscheduler 34/7 run.py'ye ulasmali). Kod yolu + dondurulmus girdi + ckpt; yalniz mekanik + 'ogreniyor mu'.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H06-ASTP-k4-ae-duman",
+          "alt": 0.05,
+          "ust": 0.9749,
+          "kaynak": "alt: sans 0.02 x2.5 (H00-k4 dev ep2 0.147-0.198, runs 094648/094652/094657; lr ep1-2 iki cizelgede de 1e-5 = ayni); ust: K5-final §6 R-a 0.975 (sizinti)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H06-H02-k4-ae-duman",
+          "alt": 0.05,
+          "ust": 0.9749,
+          "kaynak": "alt: sans x2.5 (H02 k8 dev ep1 0.198-0.217); ust: R-a 0.975"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 5,
+          "ust": 400,
+          "kaynak": "duman olcumu H00-k8 46.5 s, H02 32.0 s (2 ep, k8); k4 daha kisa; mekanik pay"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 2,
+          "ust": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_n_epochs",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "--duman --duman-epoch 2 (rakip_kos: tarif.update(ayar) sonrasi)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_start",
+          "alt": 34,
+          "ust": 34,
+          "kaynak": "kart H06: lrscheduler_start 5 -> 34 run.py'ye ulasmali (bilgi.run_args)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_step",
+          "alt": 7,
+          "ust": 7,
+          "kaynak": "kart H06: lrscheduler_step 1 -> 7"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi_n",
+          "alt": 3,
+          "ust": 3,
+          "kaynak": "kart H06: yalniz {n-epochs, lrscheduler_start, lrscheduler_step}"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_sayilan",
+          "alt": 10,
+          "ust": 10,
+          "kaynak": "2 ep x 5 adim"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_toplam",
+          "alt": 10,
+          "ust": 10
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_son_epoch",
+          "alt": 9.9e-06,
+          "ust": 1.01e-05,
+          "kaynak": "ep 1-2'de bozunma yok (milestone 34)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_bozunma_sayisi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_sayisi",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "Kaggle 2xT4, batch 48 DataParallel (K4/K5 ile ayni)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "batch_size",
+          "alt": 48,
+          "ust": 48,
+          "kaynak": "run_esc.sh @31088be"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "deg_batch_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dev protokolu: tek bolum (egitim lowres_k4_s{s}_dev, deg. ic_val fold4)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "yerel_akis_testi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "m4_testsiz",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'metrics.json'da test anahtari (M4)'; fold5 yuklenmez"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 §2: dondurulmus 16 kHz girdi (env/ses16_donuk_pin.json, b9956353...)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "resample_sox",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dondurulmus paket sox ile uretildi (K5 oturum A)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "kart H06 Mekanik DUR 'GPU0 > 14.0 GiB'; T4 14.56 GiB (K3 v1 OOM); AST k4 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "onbellekten_fold",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "her satir gercekten egitilmeli (onbellek cakismasi = mekanik hata)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_per_epoch",
+          "alt": 5,
+          "ust": 5,
+          "kaynak": "k=4: ceil(200/48)=5 (varyantlar/h06_adim_esit/cizelge_kontrol.json)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_decay",
+          "alt": 0.85,
+          "ust": 0.85,
+          "kaynak": "tarif: decay 0.85 her iki cizelgede"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_ckpt_h02_parmakizi_ayni",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'H02 ckpt sha256 != 5fa59385...'; tensor parmak izi 428c07c1 (yalniz H02 kolunda anahtar var)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_artan",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_belirtec_sayisi",
+          "alt": 257,
+          "ust": 257,
+          "kaynak": "H02 karti: 8x32 yama + CLS"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268,
+          "kaynak": "H02 as2m on-ucu (K5-final §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_std",
+          "alt": 4.569,
+          "ust": 4.569,
+          "kaynak": "H02 as2m on-ucu"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ON-UCUS — H06-ASTP-k4-ae s0, TAM 170 ep (850 adim); bu kosum s0 VERI NOKTASIDIR (asama 3'te tekrar yok). Kapi: kartin Mekanik DUR satiri (epoch 170, adim 850, lr ep35 8.5e-6, ep170 3.876e-7 +-%1, tarif_sapmasi anahtarlari, bellek, girdi, M4). Yonlu kapi yok.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H06-ASTP-k4-ae",
+          "alt": 0.4,
+          "ust": 0.9749,
+          "kaynak": "alt: H00 karti asagi yonlu kurulum hatasi esigi k=4 (K5-B on-ucus ile ayni taban; H00-k4 dev 0.7908); ust: K5-final §6 R-a 0.975 sizinti. Kartin INCELE esigi 0.920 kapida DEGIL (h06_yorum.py sira 1)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1200,
+          "ust": 4080,
+          "kaynak": "olculmus 42.6 dk = 2556 s (kart §6); ust = satir zaman siniri 68 dk"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 170,
+          "ust": 170,
+          "kaynak": "kart Mekanik DUR 'epoch sayisi != 170'"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_n_epochs",
+          "alt": 170,
+          "ust": 170
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_start",
+          "alt": 34,
+          "ust": 34
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_step",
+          "alt": 7,
+          "ust": 7
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi_n",
+          "alt": 3,
+          "ust": 3,
+          "kaynak": "kart Mekanik DUR 'tarif_sapmasi anahtarlari {n-epochs, lrscheduler_start, lrscheduler_step} disinda'"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_sayilan",
+          "alt": 850,
+          "ust": 850,
+          "kaynak": "kart Mekanik DUR 'progress adimi != 850'"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_toplam",
+          "alt": 850,
+          "ust": 850
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_ep35",
+          "alt": 8.415e-06,
+          "ust": 8.585e-06,
+          "kaynak": "kart Mekanik DUR 'lr log'u ep 35'te != 8.5e-6 (+-%1)'"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_son_epoch",
+          "alt": 3.8371936e-07,
+          "ust": 3.9147126e-07,
+          "kaynak": "kart Mekanik DUR 'ep 170'te != 3.876e-7 (+-%1)'"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_bozunma_sayisi",
+          "alt": 20,
+          "ust": 20,
+          "kaynak": "cizelge_kontrol.json: milestone 34,41,...,167"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_ilk_bozunma_epoch",
+          "alt": 35,
+          "ust": 35,
+          "kaynak": "cizelge_kontrol.json"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_ilk_epoch",
+          "alt": 1e-05,
+          "ust": 1e-05,
+          "kaynak": "lr 1e-5 (tarif)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_sayisi",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "Kaggle 2xT4, batch 48 DataParallel (K4/K5 ile ayni)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "batch_size",
+          "alt": 48,
+          "ust": 48,
+          "kaynak": "run_esc.sh @31088be"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "deg_batch_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dev protokolu: tek bolum (egitim lowres_k4_s{s}_dev, deg. ic_val fold4)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "yerel_akis_testi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "m4_testsiz",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'metrics.json'da test anahtari (M4)'; fold5 yuklenmez"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 §2: dondurulmus 16 kHz girdi (env/ses16_donuk_pin.json, b9956353...)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "resample_sox",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dondurulmus paket sox ile uretildi (K5 oturum A)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "kart H06 Mekanik DUR 'GPU0 > 14.0 GiB'; T4 14.56 GiB (K3 v1 OOM); AST k4 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "onbellekten_fold",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "her satir gercekten egitilmeli (onbellek cakismasi = mekanik hata)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_per_epoch",
+          "alt": 5,
+          "ust": 5,
+          "kaynak": "k=4: ceil(200/48)=5 (varyantlar/h06_adim_esit/cizelge_kontrol.json)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_decay",
+          "alt": 0.85,
+          "ust": 0.85,
+          "kaynak": "tarif: decay 0.85 her iki cizelgede"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_ckpt_h02_parmakizi_ayni",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'H02 ckpt sha256 != 5fa59385...'; tensor parmak izi 428c07c1 (yalniz H02 kolunda anahtar var)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_artan",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_belirtec_sayisi",
+          "alt": 257,
+          "ust": 257,
+          "kaynak": "H02 karti: 8x32 yama + CLS"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268,
+          "kaynak": "H02 as2m on-ucu (K5-final §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_std",
+          "alt": 4.569,
+          "ust": 4.569,
+          "kaynak": "H02 as2m on-ucu"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — 10 satir: H02-25 s0-s2, H02-SE s0, (AST-P-SE, H02-SE) s1, s2, AST-P-25 s0-s2. SON ASAMA: kuyruk bu kurallari kapida SINAMAZ (yalniz kayit). Gecerlilik (kol basina epoch/adim/lr, bit-bit R5, tek ses16 parmak izi, ckpt sha256) + etiket: scripts/h06_yorum.py (kart §5).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.4,
+          "ust": 0.9749,
+          "kaynak": "kurulum hatasi tabani / R-a sizinti (her kol ortalamasi); INCELE esikleri h06_yorum.py'de"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 25,
+          "ust": 170,
+          "kaynak": "25-ep kollari 25, SE kollari 170 (kol basina kesin denetim h06_yorum.py)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_son_epoch",
+          "alt": 3.8371936e-07,
+          "ust": 3.9147126e-07,
+          "kaynak": "iki cizelgede de son epoch lr = 0.85^20 x 1e-5 (cizelge_kontrol.json)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lr_bozunma_sayisi",
+          "alt": 20,
+          "ust": 20,
+          "kaynak": "iki cizelgede de 20 bozunma"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi_n",
+          "alt": 0,
+          "ust": 3
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_sayisi",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "Kaggle 2xT4, batch 48 DataParallel (K4/K5 ile ayni)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "batch_size",
+          "alt": 48,
+          "ust": 48,
+          "kaynak": "run_esc.sh @31088be"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "deg_batch_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dev protokolu: tek bolum (egitim lowres_k4_s{s}_dev, deg. ic_val fold4)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "yerel_akis_testi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "m4_testsiz",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'metrics.json'da test anahtari (M4)'; fold5 yuklenmez"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 §2: dondurulmus 16 kHz girdi (env/ses16_donuk_pin.json, b9956353...)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "resample_sox",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dondurulmus paket sox ile uretildi (K5 oturum A)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "kart H06 Mekanik DUR 'GPU0 > 14.0 GiB'; T4 14.56 GiB (K3 v1 OOM); AST k4 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "onbellekten_fold",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "her satir gercekten egitilmeli (onbellek cakismasi = mekanik hata)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "adim_per_epoch",
+          "alt": 5,
+          "ust": 5,
+          "kaynak": "k=4: ceil(200/48)=5 (varyantlar/h06_adim_esit/cizelge_kontrol.json)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "run_lrscheduler_decay",
+          "alt": 0.85,
+          "ust": 0.85,
+          "kaynak": "tarif: decay 0.85 her iki cizelgede"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_ckpt_h02_parmakizi_ayni",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kart H06 Mekanik DUR 'H02 ckpt sha256 != 5fa59385...'; tensor parmak izi 428c07c1 (yalniz H02 kolunda anahtar var)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_artan",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_belirtec_sayisi",
+          "alt": 257,
+          "ust": 257,
+          "kaynak": "H02 karti: 8x32 yama + CLS"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268,
+          "kaynak": "H02 as2m on-ucu (K5-final §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_std",
+          "alt": 4.569,
+          "ust": 4.569,
+          "kaynak": "H02 as2m on-ucu"
+        }
+      ]
+    }
+  }
+}

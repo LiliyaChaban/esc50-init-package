@@ -1,0 +1,30 @@
+{
+ "klip": 400,
+ "sinif": 50,
+ "split": "lowres_k8_s0_dev.csv (egitim, fold1-3)",
+ "normalizasyon": [
+  -4.268,
+  4.569
+ ],
+ "girdi_mom": [
+  -0.2669,
+  0.6122
+ ],
+ "ses": "torchaudio",
+ "H02_ssl_denetimli": {
+  "ckpt": "60d61e8b",
+  "loo_1nn_cls": 0.915,
+  "loo_1nn_ort_havuz": 0.9125,
+  "cls_norm_ort": 5.367
+ },
+ "H04_ssl_only": {
+  "ckpt": "6eb95936",
+  "loo_1nn_cls": 0.4575,
+  "loo_1nn_ort_havuz": 0.6025,
+  "cls_norm_ort": 0.53
+ },
+ "fark_cls_puan_H04_eksi_H02": -45.75,
+ "sans": 0.02,
+ "sure_sn": 292.2,
+ "okuma_kurali_kart": "donuk-kNN(SSL) >= donuk-kNN(H02) - 5 puan iken ince ayarli D <= -MDE5 ise 'temsil zayif'tan cok 'tarif kisa' yonunde kanit; (C) ile birlikte raporlanir, karar degistirmez"
+}

@@ -1,0 +1,455 @@
+{
+  "_aciklama": "ON-KAYIT (2026-10-06, deney-yurutucu; K5 final, hipotezler/K5-final.md; kuyruk BASLATILMADAN once yazildi, kosum sonrasi DEGISTIRILMEZ; hash hipotezler/ONKAYIT-K5.sha256). Metrik test_acc_son_epoch (5-fold ortalamasi, son epoch; secim yok). Kapilar yalniz mekanik + kurulum-hatasi/sizinti sinirlari; test verisinde yon kapisi yok. Oturum B: k=4 + k=8 iki kol (dondurulmus paket Dataset'ten, pin dogrulamali).",
+  "metrik": "test_acc_son_epoch",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — k=4 s0 fold1 (resmi test fold'u), 2 epoch, iki kol (AST-P, H02): kod yolu cv5+lowres+dondurulmus ses+test kilidi; yalniz mekanik + 'ogreniyor mu'.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "AST-P-k4-duman-test",
+          "alt": 0.05,
+          "ust": 0.9749,
+          "kaynak": "alt: sans 0.02'nin 2.5 kati (H00-k4 dev ep2 0.147-0.198, runs 094648/094652/094657); ust: K5-final §6 R-a 0.975"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02-k4-duman-test",
+          "alt": 0.05,
+          "ust": 0.9749,
+          "kaynak": "alt: sans x2.5 (H02 k8 dev ep1 = 9 adim 0.198-0.217 ~ k4 ep2 = 10 adim); ust: R-a"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 5,
+          "ust": 400,
+          "kaynak": "duman olcumu H00-k8 46.5 s, H02 32.0 s (2 ep, k8); k4 daha kisa; mekanik pay"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 2,
+          "ust": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_sayisi",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "kullanici karari Kaggle 2xT4, batch 48 DataParallel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "batch_size",
+          "alt": 48,
+          "ust": 48,
+          "kaynak": "run_esc.sh @31088be"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "deg_batch_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "K5-final §2: tarif birebir"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "yerel_akis_testi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_kilidi",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "deney-sozlesmesi §K5: test kosumlarinda test_<metrik>; K5-final §0"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "m4_testsiz",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "test kilidinde test_ anahtari VAR (m4_testsiz=0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kullanici karari: 16 kHz girdi dondurulur (K5-final §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "resample_sox",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dondurulmus paket sox ile uretilir (resmi prep_esc50.py yolu)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lowres_k",
+          "alt": 4,
+          "ust": 4
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_klip_sayisi",
+          "alt": 200,
+          "ust": 200,
+          "kaynak": "lowres_k{K}: sinif basina K x 50 sinif"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "Tesla T4 toplam 14.56 GiB (K3 v1 OOM); 14.0 = sef marj esigi (k3-baseline-v2/tur* beklentileri); AST k-kollari 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_artan",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_belirtec_sayisi",
+          "alt": 257,
+          "ust": 257,
+          "kaynak": "H02 karti: 8x32 yama + CLS"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268,
+          "kaynak": "H05 OLDUR -> final EAT on-ucu as2m (tahlil-tur2 §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_std",
+          "alt": 4.569,
+          "ust": 4.569,
+          "kaynak": "H05 OLDUR -> as2m"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_ckpt_h02_parmakizi_ayni",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "H02 ckpt 60d61e8b, tensor parmak izi 428c07c1… (H04/SSL ckpt'i DEGIL)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "onbellekten_fold",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "duman/on-ucus gercekten egitilmeli (onbellek cakismasi = mekanik hata)"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ON-UCUS — k=4 s0 fold1, tam 25 epoch, iki kol. P: sonlu, kollar farkli, ckpt/normalizasyon, bellek, dondurulmus girdi. E: yalniz kurulum-hatasi/sizinti sinirlari (test verisinde YON KAPISI YOK; K5-final §7). fold1 sonuclari onbellekten asama 3 s0'a devredilir.",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "AST-P-k4-onucus-test",
+          "alt": 0.4,
+          "ust": 0.9749,
+          "kaynak": "alt: H00 karti asagi yonlu kurulum hatasi esigi k=4 (tek fold); ust: AST-P tek fold k=4 >= 0.975 (R-a); H02 tek fold k=4 >= 0.95 = AST-P tam-veri cv5 0.9503 (K5-final §6 R-b, kullanici: 'EAT k=4 AST-P tam veriye yakin/ustu -> sizinti denetimi')"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02-k4-onucus-test",
+          "alt": 0.4,
+          "ust": 0.9499,
+          "kaynak": "alt: kurulum hatasi (AST-P ile ayni taban); ust: AST-P tek fold k=4 >= 0.975 (R-a); H02 tek fold k=4 >= 0.95 = AST-P tam-veri cv5 0.9503 (K5-final §6 R-b, kullanici: 'EAT k=4 AST-P tam veriye yakin/ustu -> sizinti denetimi')"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "H02-k4-onucus-test",
+          "referans": "AST-P-k4-onucus-test",
+          "beklenen": "+",
+          "en_az": -0.1,
+          "kaynak": "MEKANIK (bilimsel kapi degil): dev D +3.60 GA [+2.31,+4.89]; tek fold'da >= 10 puan ters fark = kurulum hatasi duzeyi (yanlis ckpt/normalizasyon; H04 SSL-only bile -26 idi). K5-final §7"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "H02-k4-onucus-test",
+          "referans": "AST-P-k4-onucus-test",
+          "en_cok": 0.16,
+          "kaynak": "K5-final §6 R-d tavani (k=4) + 3 puan tek-fold gurultu payi (dev tek-fold eslestirilmis sd 1.04)"
+        },
+        {
+          "tur": "sure_orani",
+          "referans": "AST-P-k4-onucus-test",
+          "en_cok": 1.0,
+          "kaynak": "tahlil-tur1 §3.5: EAT/AST epoch suresi 0.58 (olculen); > 1.0 = EAT kolu beklenmedik yol"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 60,
+          "ust": 1500,
+          "kaynak": "olculen fold suresi AST k4 382 / k16 726 s, EAT k8 291 s (tahlil-tur1 §1.1, tur2 §1.3); ~0.3x/3x pay"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 25,
+          "ust": 25
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "gpu_sayisi",
+          "alt": 2,
+          "ust": 2,
+          "kaynak": "kullanici karari Kaggle 2xT4, batch 48 DataParallel"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "batch_size",
+          "alt": 48,
+          "ust": 48,
+          "kaynak": "run_esc.sh @31088be"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "deg_batch_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "K5-final §2: tarif birebir"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "yerel_akis_testi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_kilidi",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "deney-sozlesmesi §K5: test kosumlarinda test_<metrik>; K5-final §0"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "m4_testsiz",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "test kilidinde test_ anahtari VAR (m4_testsiz=0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "kullanici karari: 16 kHz girdi dondurulur (K5-final §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "resample_sox",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "dondurulmus paket sox ile uretilir (resmi prep_esc50.py yolu)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "lowres_k",
+          "alt": 4,
+          "ust": 4
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_klip_sayisi",
+          "alt": 200,
+          "ust": 200,
+          "kaynak": "lowres_k{K}: sinif basina K x 50 sinif"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "Tesla T4 toplam 14.56 GiB (K3 v1 OOM); 14.0 = sef marj esigi (k3-baseline-v2/tur* beklentileri); AST k-kollari 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_artan",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "H02 karti Mekanik DUR"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_belirtec_sayisi",
+          "alt": 257,
+          "ust": 257,
+          "kaynak": "H02 karti: 8x32 yama + CLS"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268,
+          "kaynak": "H05 OLDUR -> final EAT on-ucu as2m (tahlil-tur2 §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_std",
+          "alt": 4.569,
+          "ust": 4.569,
+          "kaynak": "H05 OLDUR -> as2m"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_ckpt_h02_parmakizi_ayni",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "H02 ckpt 60d61e8b, tensor parmak izi 428c07c1… (H04/SSL ckpt'i DEGIL)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "onbellekten_fold",
+          "alt": 0,
+          "ust": 0,
+          "kaynak": "duman/on-ucus gercekten egitilmeli (onbellek cakismasi = mekanik hata)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — k=4 s0-s2 ve k=8 s0-s2 x 5 fold, iki kol (12 satir). SON ASAMA: kuyruk bu kurallari kapida SINAMAZ (yalniz kayit); karar scripts/k5_analiz.py + deney-tahlilci (K5-final §4-§6).",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc_son_epoch",
+          "alt": 0.0,
+          "ust": 0.9749,
+          "kaynak": "K5-final §6 R-a (kullanici): kol/seed 5-fold ort >= 0.975 -> sizinti denetimi"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "epoch_sayisi",
+          "alt": 25,
+          "ust": 25
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "fold_sayisi",
+          "alt": 5,
+          "ust": 5
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_kilidi",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "ses16_donuk",
+          "alt": 1,
+          "ust": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "tarif_sapmasi",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mem_tepe_gib_gpu0",
+          "alt": 0.0,
+          "ust": 14.0,
+          "kaynak": "Tesla T4 toplam 14.56 GiB (K3 v1 OOM); 14.0 = sef marj esigi (k3-baseline-v2/tur* beklentileri); AST k-kollari 13.21 GiB, EAT 4.75 GiB (tahlil-tur2 §0)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_bas_disi_eksik",
+          "alt": 0,
+          "ust": 0
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "eat_dataset_mean",
+          "alt": -4.268,
+          "ust": -4.268
+        },
+        {
+          "tur": "min_kosum",
+          "n": 12
+        }
+      ]
+    }
+  }
+}

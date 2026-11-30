@@ -1,0 +1,30 @@
+{
+ "ckpt": "data\\hf_cache\\eat\\6eb95936bf1061cacee1c0b89404a1aca9a3c62a\\model.safetensors",
+ "yukleme": {
+  "ckpt_anahtar_sayisi": 150,
+  "yuklenen_tensor": 150,
+  "eksik": [],
+  "artan": []
+ },
+ "cikti_sekli": [
+  2,
+  50
+ ],
+ "kayip": 4.4564,
+ "gradyanli_parametre": "153/153",
+ "kodlayici_ckpt_ile_bitbit_ayni": "150/150",
+ "rastgele_initten_farkli_tensor": 150,
+ "rastgele_initle_ayni": [],
+ "h02_ckpt_ile_bitbit_ayni_tensor": [
+  "fixed_positional_encoder.positions"
+ ],
+ "h02_parmakizi": "428c07c1b354e03b",
+ "ssl_parmakizi": "c6069fb35e47f29a",
+ "bas_ilkleme": {
+  "ln_w_1": true,
+  "ln_b_0": true,
+  "lin_w_abs_maks": 0.03608,
+  "kaiming_sinir": 0.03608
+ },
+ "dataparallel_maks_fark": 0.0
+}

@@ -1,0 +1,301 @@
+{
+ "tamam": true,
+ "senaryolar": [
+  {
+   "senaryo": "01 (i) KORUNDU",
+   "beklenen": "(i) KORUNDU",
+   "etiket": "(i) KORUNDU",
+   "ok": true,
+   "gerekce": "Sira 4: DSE +6.47 >= X 4.69, GA_alt(dSE) +6.09 >= +1.0, dSE_s > 0 3/3",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "02 (ii) KUCULDU (a)",
+   "beklenen": "(ii) KUCULDU",
+   "etiket": "(ii) KUCULDU",
+   "ok": true,
+   "gerekce": "Sira 3: (a) C <= -3.48 ve GA_ust(C) < 0 ; (b) rho <= 0.5 ve c_s < 0 3/3",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "03 (ii) KUCULDU (b) rho<=0.5, c_s<0 3/3",
+   "beklenen": "(ii) KUCULDU",
+   "etiket": "(ii) KUCULDU",
+   "ok": true,
+   "gerekce": "Sira 3: (b) rho <= 0.5 ve c_s < 0 3/3",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "04 (iii) BELIRSIZ",
+   "beklenen": "(iii) BELIRSIZ",
+   "etiket": "(iii) BELIRSIZ",
+   "ok": true,
+   "gerekce": "Sira 5: ne (ii) ne (i)",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "05 CERCEVE YOK",
+   "beklenen": "CERCEVE YOK",
+   "etiket": "CERCEVE YOK",
+   "ok": true,
+   "gerekce": "Sira 2: D25 +1.83 < +3.48 (MDE3); test +8.23 ile tutarsiz -> tahlilci teshis",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "06 INCELE AST-P-SE >= 0.920",
+   "beklenen": "INCELE",
+   "etiket": "INCELE",
+   "ok": true,
+   "gerekce": "Sira 1 kirmizi bayrak: AST-P-SE s0 = 92.50 >= 92.0; H02-SE s0 = 97.50 >= 94.9 -> sizinti/veri yolu denetimi (egitim-csv ∩ fold4, src_file, onbellek imzasi, ckpt sha256)",
+   "askida": "(i) KORUNDU (Sira 4: DSE +5.00 >= X 4.69, GA_alt(dSE) +5.00 >= +1.0, dSE_s > 0 3/3)",
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "07 INCELE D25 > 13 (R-d)",
+   "beklenen": "INCELE",
+   "etiket": "INCELE",
+   "ok": true,
+   "gerekce": "Sira 2: D25 +14.17 > +13 (R-d)",
+   "askida": "Sira 3-5 D25 > 13 nedeniyle askida",
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "08 INCELE asagi yon SE < 25 - 5",
+   "beklenen": "INCELE",
+   "etiket": "INCELE",
+   "ok": true,
+   "gerekce": "Sira 1 kirmizi bayrak: asagi yon: AST-P-SE s0 73.00 < 25-ep 79.00 - 5 (cizelge/lr log denetimi); asagi yon: AST-P-SE s1 74.00 < 25-ep 80.00 - 5 (cizelge/lr log denetimi); asagi yon: AST-P-SE s2 72.00 < 25-ep 78.00 - 5 (cizelge/lr log denetimi); asagi yon: H02-SE s0 81.00 < 25-ep 87.00 - 5 (cizelge/lr log denetimi); asagi yon: H02-SE s1 82.00 < 25-ep 88.00 - 5 (cizelge/lr log denetimi); asagi yon: H02-SE s2 80.50 < 25-ep 86.50 - 5 (cizelge/lr log denetimi) -> sizinti/veri yolu denetimi (egitim-csv ∩ fold4, src_file, onbellek imzasi, ckpt sha256)",
+   "askida": "(i) KORUNDU (Sira 4: DSE +8.17 >= X 4.69, GA_alt(dSE) +7.45 >= +1.0, dSE_s > 0 3/3)",
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "09 (i+) KORUNDU-BUYUDU",
+   "beklenen": "(i+) KORUNDU-BUYUDU",
+   "etiket": "(i+) KORUNDU-BUYUDU",
+   "ok": true,
+   "gerekce": "Sira 4 + ek kural: DSE +9.47 >= X 2.50; C +4.47 >= +3.48, GA_alt(C) > 0",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "10 mekanik DUR lr(ep35)",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 1: 20261011-020000_H06-ASTP-k4-ae_s1: lr(ep35) 1.0000e-05 != 8.5e-6 (+-%1)",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "lr"
+   ]
+  },
+  {
+   "senaryo": "11 n<3 (H02-SE s2 yok)",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: n<3 kol(lar): {'H06-H02-k4-ae': 2}. ",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "12 mekanik DUR bellek > 14",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 1: 20261012-020000_H06-ASTP-k4-ae_s2: mem_tepe_gib_gpu0 14.2 (> 14.0 GiB ya da olcum yok)",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "bellek"
+   ]
+  },
+  {
+   "senaryo": "13 mekanik DUR ikinci ses16 parmak izi",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 2: H06 satirlarinda birden fazla ses16_parmakizi: ['6d8e6a5a782c3ebc', 'b9956353f6c2f647']; ses16_parmakizi ['6d8e6a5a782c3ebc', 'b9956353f6c2f647'] != pin b9956353f6c2f647",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "ses16",
+    "ses16"
+   ]
+  },
+  {
+   "senaryo": "14 mekanik DUR M4 test anahtari",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 1: 20261010-000000_H06-ASTP-k4-25_s0: metrics.json'da test anahtari / m4_testsiz != 1",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "M4"
+   ]
+  },
+  {
+   "senaryo": "15 mekanik DUR H02 ckpt sha",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 1: 20261010-030000_H06-H02-k4-ae_s0: H02 ckpt sha256 8623072d != 5fa59385 / varyant h02_eat",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "ckpt"
+   ]
+  },
+  {
+   "senaryo": "16 mekanik DUR epoch sayisi",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: mekanik DUR 1: 20261010-020000_H06-ASTP-k4-ae_s0: epoch_sayisi 25 != 170",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": [
+    "epoch"
+   ]
+  },
+  {
+   "senaryo": "17 basarisiz kosum rc=95 (NaN)",
+   "beklenen": "(iii) YETERSIZ",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "gerekce": "Sira 0: n<3 kol(lar): {'H06-H02-k4-ae': 2}. ",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "18 secenek A- (a25 = H00-k4)",
+   "beklenen": "(i) KORUNDU",
+   "etiket": "(i) KORUNDU",
+   "ok": true,
+   "gerekce": "Sira 4: DSE +6.47 >= X 4.69, GA_alt(dSE) +6.09 >= +1.0, dSE_s > 0 3/3",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "19 secenek C (i*)",
+   "beklenen": "(i*) KORUNDU (alt sinir)",
+   "etiket": "(i*) KORUNDU (alt sinir)",
+   "ok": true,
+   "gerekce": "(i*): D_alt +6.17 >= X 4.69, GA_alt +5.45 >= +1.0, 3/3 > 0",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "20 secenek C (iii)",
+   "beklenen": "(iii) BELIRSIZ",
+   "etiket": "(iii) BELIRSIZ",
+   "ok": true,
+   "gerekce": "(i*) saglanmadi",
+   "askida": null,
+   "sigma_rep": null,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "21 sigma_rep (A + H00-k4 var)",
+   "beklenen": "(i) KORUNDU",
+   "etiket": "(i) KORUNDU",
+   "ok": true,
+   "gerekce": "Sira 4: DSE +6.47 >= X 4.69, GA_alt(dSE) +6.09 >= +1.0, dSE_s > 0 3/3",
+   "askida": null,
+   "sigma_rep": 0.7071067811865476,
+   "mekanik_dur": []
+  },
+  {
+   "senaryo": "22 R5 bit-bit (H02-SE s2 preds = H02-SE s0 preds)",
+   "etiket": "(iii) YETERSIZ",
+   "ok": true,
+   "mekanik_dur": [
+    "H06-H02-k4-ae: s0 ve s2 bit-bit ayni"
+   ]
+  },
+  {
+   "senaryo": "beklenti kapisi asama 1: k1_gecerli",
+   "rc": 0,
+   "beklenen_rc": [
+    0,
+    1
+   ],
+   "ok": true,
+   "ihlal": []
+  },
+  {
+   "senaryo": "beklenti kapisi asama 1: k1_lr_args_yok",
+   "rc": 2,
+   "beklenen_rc": [
+    2
+   ],
+   "ok": true,
+   "ihlal": [
+    "| 🔴 İHLAL | ikincil_aralik | H06-ASTP-k4-ae-duman/s0 run_lrscheduler_start=5 ∉ [34,34] |"
+   ]
+  },
+  {
+   "senaryo": "beklenti kapisi asama 2: k2_gecerli",
+   "rc": 0,
+   "beklenen_rc": [
+    0,
+    1
+   ],
+   "ok": true,
+   "ihlal": []
+  },
+  {
+   "senaryo": "beklenti kapisi asama 2: k2_lr35_bozuk",
+   "rc": 2,
+   "beklenen_rc": [
+    2
+   ],
+   "ok": true,
+   "ihlal": [
+    "| 🔴 İHLAL | ikincil_aralik | H06-ASTP-k4-ae/s0 lr_ep35=1e-05 ∉ [8.415e-06,8.585e-06] |",
+    "| 🔴 İHLAL | ikincil_aralik | H06-ASTP-k4-ae/s0 lr_ilk_bozunma_epoch=36 ∉ [35,35] |"
+   ]
+  },
+  {
+   "senaryo": "beklenti kapisi asama 2: k2_adim_bozuk",
+   "rc": 2,
+   "beklenen_rc": [
+    2
+   ],
+   "ok": true,
+   "ihlal": [
+    "| 🔴 İHLAL | ikincil_aralik | H06-ASTP-k4-ae/s0 adim_sayilan=125 ∉ [850,850] |"
+   ]
+  },
+  {
+   "senaryo": "beklenti kapisi asama 2: k2_bellek",
+   "rc": 2,
+   "beklenen_rc": [
+    2
+   ],
+   "ok": true,
+   "ihlal": [
+    "| 🔴 İHLAL | ikincil_aralik | H06-ASTP-k4-ae/s0 mem_tepe_gib_gpu0=14.3 ∉ [0.0,14.0] |"
+   ]
+  }
+ ]
+}

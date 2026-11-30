@@ -1,0 +1,12 @@
+{
+ "parmakizi": "b9956353f6c2f647af694cebe7ff15479d15c0e83dbe6a758ea1e6f6485ffed3",
+ "zip_sha256": "ebe06d2dae644082023af157915c9640a218246204b149732b2be28fde0f7f76",
+ "manifest_sha256": "23d026dd4cdb89869711c66816cada6db8f5b9bb4e2773a73373e77efd9323af",
+ "n": 2000,
+ "arac": "sox",
+ "surum": "/usr/bin/sox:      SoX v14.4.2",
+ "uretim": "2026-10-06T21:58:51",
+ "kaynak": "K5 oturum A (env/kaggle/ses16_donuk.json)",
+ "a_kosum_sayisi": 10,
+ "pinlendi": "2026-10-07T14:08:43"
+}

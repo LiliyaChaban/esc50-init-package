@@ -1,0 +1,7 @@
+# K5 final on-kaydi (2026-10-06, deney-yurutucu; kuyruk k5-A/k5-B BASLATILMADAN once). rakip_kos.py --test-kilidi her kosumda dogrular.
+3eded00595a123f642342d30ae688d3e4513ab3aa7e9bc95464013b155bdcf4d *hipotezler/K5-final.md
+70472c72492cbe8340af8d2486088a153b5c1fa222ebc9a9237284259d58000d *kuyruk/k5-A.beklenti.json
+0c390480134a9c86fcaaf687a6ece4cb48171efa8b303533fc5755b58aa6d1ca *kuyruk/k5-B.beklenti.json
+5a403b86bc7c76330cacbb6952788561b913dc817c771ec9e4b692901574e269 *kuyruk/k5-A.jsonl
+c46f1d9b5033e2c2328764d597790e45257707fb4ce493e611a8992f77067770 *kuyruk/k5-B.jsonl
+bfa904037dcf17c97eb0363dda333c06f330b54c0239748e7d52c2d9b36d7a19 *scripts/k5_analiz.py

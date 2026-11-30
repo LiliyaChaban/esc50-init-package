@@ -1,0 +1,33 @@
+{
+  "_aciklama": "H04 (SSL-only EAT init) agirlik pini (deney-yurutucu, 2026-10-06). Kart hipotezler/H04.md 'Uygulama notu'. Model kodu YENIDEN ALINMAZ: varyantlar/h02_eat_init/eat_kod/ + eat_adaptor.py aynen kullanilir (sha256'lar asagida; SSL deposundaki kopyalarla bayt bayt ayni oldugu [D] dogrulandi).",
+  "hf_repo": "worstchan/EAT-base_epoch30_pretrain",
+  "hf_rev": "6eb95936bf1061cacee1c0b89404a1aca9a3c62a",
+  "hf_rev_tarih": "2025-05-06T09:15:52Z",
+  "dosya": "model.safetensors",
+  "url": "https://huggingface.co/worstchan/EAT-base_epoch30_pretrain/resolve/6eb95936bf1061cacee1c0b89404a1aca9a3c62a/model.safetensors",
+  "boyut": 359905840,
+  "sha256": "8623072d09aac4f3ad1168b4fed3a24e4f68fe1da25b9fe733375efb237e5f48",
+  "hf_api_parametre_F32": 89972736,
+  "lisans": "MIT (HF README front-matter 'license: mit'); LICENSE metni H02'deki eat_kod/LICENSE (ayni yazarlar, github.com/cwx-worst-one/EAT @06c1c34)",
+  "beklenen": {
+    "ckpt_anahtar_sayisi": 150,
+    "yuklenen_tensor": 150,
+    "eksik": [],
+    "artan": [],
+    "h02_tensor_parmakizi_DEGIL": "428c07c1b354e03bbfcac27fff69bc525b81d301f50dd4cffdc82788919befe8"
+  },
+  "kod_karsilastirma_D": {
+    "_aciklama": "SSL deposunun pinli revizyonundaki dosyalar indirildi (2026-10-06), CRLF->LF sha256 H02 pin'leriyle karsilastirildi. HF API blobId'leri (git blob) de esit.",
+    "eat_model.py": {"ssl": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37", "h02_pin": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37", "esit": true, "git_blob": "4c2bfc54c1638a38f75f873f35c5fbd61c1c04e4"},
+    "model_core.py": {"ssl": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768", "h02_pin": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768", "esit": true, "git_blob": "9eb026f4358203d1640109081c56b64291882db6"},
+    "configuration_eat.py": {"ssl": "761f19555f0d53aa7725ffb83a6e4eec652af97244134ea5147edca71be9b9e5", "esit": true},
+    "modeling_eat.py": {"ssl": "41eaf4b87923a56ef13899cbbe6d6ec9642d1f58db2e0b2661aae611eccfce9f", "esit": true},
+    "config.json": {"ssl": "2e7d67b4c77586cd495c9691152e49280c6be720a0e04da2c66822b1e94503ff", "h02": "1ef430641081c2dc8bb558aece34f278083b69b3701ac4dde36765f539781be9", "esit": false,
+                    "fark": "yalniz model_variant ('finetune' -> 'pretrain') ve 'model_type' anahtarinin sirasi; butun mimari hiperparametreleri (depth 12, embed 768, heads 12, patch 16, max_length 768, mel_bins 128, layer_norm_first false, fixed_positions true, norm_eps 1e-6, drop 0) AYNI. eat_adaptor.eat_yukle model_variant'i zaten 'pretrain' olarak ezer -> etkisiz."},
+    "README.md": {"ssl": "e86d6464443e281eeaa8df774ea7b11d40eb7dc13e5329c9e7e3b02cbe4a5ac3", "esit": false, "fark": "yalniz model karti metni (baslik, aciklama, model_id); normalizasyon -4.268/4.569 ayni"}
+  },
+  "kullanilan_kod_sha256": {
+    "eat_model.py": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37",
+    "model_core.py": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768"
+  }
+}

@@ -1,0 +1,487 @@
+{
+ "tarih_utc": "2026-10-05T16:55:33+00:00",
+ "makine": "DESKTOP-IILOO5S",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "python": "3.14.3",
+ "numpy": "2.4.4",
+ "komut": "python.exe scripts/veri_hazirla.py --hedef data --indirme-atla",
+ "zip": {
+  "url": "https://github.com/karolpiczak/ESC-50/archive/refs/heads/master.zip",
+  "sha256": "805afc618aff80eff0641d51311647871fead5807da68bb18e43a27db47a79ce",
+  "bayt": 645695005,
+  "commit_zip_yorumu": "33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6",
+  "not": "mevcut zip yeniden hashlendi (indirme atlandi)",
+  "sha256_eslesme": true
+ },
+ "butunluk": {
+  "wav_sayisi": 2000,
+  "meta_satir": 2000,
+  "meta_disi_wav": [],
+  "eksik_wav": [],
+  "wav_toplam_bayt": 882088000,
+  "dizin_dosya_sayisi": 2011,
+  "dizin_toplam_bayt": 884047129,
+  "meta_esc50_csv_sha256": "ca660da60191a97de289983a05821c9382d852a38a2ba8428980816b68cf6246",
+  "icerik_parmakizi": "6815de987a5131989d5073d6808e03e60a0b236e02eaf8efa69e8fe4f1bb751e",
+  "icerik_parmakizi_eslesme": true,
+  "dosya_adi_meta_uyumsuz": []
+ },
+ "dagilim": {
+  "fold": {
+   "1": 400,
+   "2": 400,
+   "3": 400,
+   "4": 400,
+   "5": 400
+  },
+  "sinif_sayisi": 50,
+  "sinif_basi": {
+   "airplane": 40,
+   "breathing": 40,
+   "brushing_teeth": 40,
+   "can_opening": 40,
+   "car_horn": 40,
+   "cat": 40,
+   "chainsaw": 40,
+   "chirping_birds": 40,
+   "church_bells": 40,
+   "clapping": 40,
+   "clock_alarm": 40,
+   "clock_tick": 40,
+   "coughing": 40,
+   "cow": 40,
+   "crackling_fire": 40,
+   "crickets": 40,
+   "crow": 40,
+   "crying_baby": 40,
+   "dog": 40,
+   "door_wood_creaks": 40,
+   "door_wood_knock": 40,
+   "drinking_sipping": 40,
+   "engine": 40,
+   "fireworks": 40,
+   "footsteps": 40,
+   "frog": 40,
+   "glass_breaking": 40,
+   "hand_saw": 40,
+   "helicopter": 40,
+   "hen": 40,
+   "insects": 40,
+   "keyboard_typing": 40,
+   "laughing": 40,
+   "mouse_click": 40,
+   "pig": 40,
+   "pouring_water": 40,
+   "rain": 40,
+   "rooster": 40,
+   "sea_waves": 40,
+   "sheep": 40,
+   "siren": 40,
+   "sneezing": 40,
+   "snoring": 40,
+   "thunderstorm": 40,
+   "toilet_flush": 40,
+   "train": 40,
+   "vacuum_cleaner": 40,
+   "washing_machine": 40,
+   "water_drops": 40,
+   "wind": 40
+  },
+  "sinif_basi_min_max": [
+   40,
+   40
+  ],
+  "dengesizlik_orani": 1.0,
+  "fold_x_sinif_min_max": [
+   8,
+   8
+  ],
+  "fold_x_sinif_hucre_sayisi": 250,
+  "target_kategori_birebir": true,
+  "target_kategori": {
+   "0": "dog",
+   "1": "rooster",
+   "2": "pig",
+   "3": "cow",
+   "4": "frog",
+   "5": "cat",
+   "6": "hen",
+   "7": "insects",
+   "8": "sheep",
+   "9": "crow",
+   "10": "rain",
+   "11": "sea_waves",
+   "12": "crackling_fire",
+   "13": "crickets",
+   "14": "chirping_birds",
+   "15": "water_drops",
+   "16": "wind",
+   "17": "pouring_water",
+   "18": "toilet_flush",
+   "19": "thunderstorm",
+   "20": "crying_baby",
+   "21": "sneezing",
+   "22": "clapping",
+   "23": "breathing",
+   "24": "coughing",
+   "25": "footsteps",
+   "26": "laughing",
+   "27": "brushing_teeth",
+   "28": "snoring",
+   "29": "drinking_sipping",
+   "30": "door_wood_knock",
+   "31": "mouse_click",
+   "32": "keyboard_typing",
+   "33": "door_wood_creaks",
+   "34": "can_opening",
+   "35": "washing_machine",
+   "36": "vacuum_cleaner",
+   "37": "clock_alarm",
+   "38": "clock_tick",
+   "39": "glass_breaking",
+   "40": "helicopter",
+   "41": "chainsaw",
+   "42": "siren",
+   "43": "car_horn",
+   "44": "engine",
+   "45": "train",
+   "46": "church_bells",
+   "47": "airplane",
+   "48": "fireworks",
+   "49": "hand_saw"
+  },
+  "esc10_klip": 400,
+  "esc10_sinif": [
+   "chainsaw",
+   "clock_tick",
+   "crackling_fire",
+   "crying_baby",
+   "dog",
+   "helicopter",
+   "rain",
+   "rooster",
+   "sea_waves",
+   "sneezing"
+  ],
+  "esc10_fold": {
+   "1": 80,
+   "2": 80,
+   "3": 80,
+   "4": 80,
+   "5": 80
+  },
+  "take_dagilimi": {
+   "A": 1527,
+   "B": 317,
+   "C": 88,
+   "D": 38,
+   "E": 15,
+   "F": 7,
+   "G": 5,
+   "H": 3
+  },
+  "ana_grup_klip": {
+   "0": 400,
+   "1": 400,
+   "2": 400,
+   "3": 400,
+   "4": 400
+  }
+ },
+ "ses": {
+  "sr": {
+   "44100": 2000
+  },
+  "kanal": {
+   "1": 2000
+  },
+  "bit": {
+   "16": 2000
+  },
+  "n_frame": {
+   "220500": 2000
+  },
+  "sure_s": {
+   "5.0000": 2000
+  },
+  "tutarli": true
+ },
+ "sizinti": {
+  "src_file_sayisi": 1524,
+  "src_file_klip_sayisi_dagilimi": {
+   "1": 1205,
+   "2": 230,
+   "3": 51,
+   "4": 23,
+   "5": 8,
+   "6": 2,
+   "7": 2,
+   "8": 3
+  },
+  "src_file_birden_fazla_foldda": 4,
+  "src_file_birden_fazla_foldda_liste": {
+   "131943": [
+    2,
+    3
+   ],
+   "134049": [
+    2,
+    3
+   ],
+   "209698": [
+    4,
+    5
+   ],
+   "234879": [
+    4,
+    5
+   ]
+  },
+  "src_file_birden_fazla_sinifta": 4,
+  "src_file_birden_fazla_sinifta_liste": {
+   "131943": [
+    "clock_alarm",
+    "clock_tick"
+   ],
+   "134049": [
+    "hen",
+    "rooster"
+   ],
+   "209698": [
+    "clock_alarm",
+    "clock_tick"
+   ],
+   "234879": [
+    "hen",
+    "rooster"
+   ]
+  },
+  "dosya_sha256_kopya_grup": 0,
+  "pcm_tam_kopya": {
+   "grup": 0,
+   "klip": 0,
+   "foldlar_arasi_grup": 0,
+   "foldlar_arasi_klip": 0,
+   "farkli_sinif_grup": 0,
+   "gruplar": []
+  },
+  "kirpik_pcm_kopya": {
+   "grup": 0,
+   "klip": 0,
+   "foldlar_arasi_grup": 0,
+   "foldlar_arasi_klip": 0,
+   "farkli_sinif_grup": 0,
+   "gruplar": []
+  },
+  "sessizlik": {
+   "tanim": "cerceve=2205 ornek (50 ms), sessiz: cerceve RMS < -60.0 dBFS; sifir_orani: tam sifir ornek orani; kirpik sure: ilk-son sifir disi ornek arasi",
+   "sessiz_cerceve_orani_ort": 0.154005,
+   "sessiz_cerceve_orani_medyan": 0.0,
+   "klip_sessiz_ge_0.25": 482,
+   "klip_sessiz_ge_0.50": 318,
+   "klip_sessiz_ge_0.75": 132,
+   "klip_sessiz_ge_0.90": 15,
+   "sifir_orani_ort": 0.10601938095238096,
+   "klip_sifir_ge_0.50": 216,
+   "tamamen_sifir_klip": [],
+   "kirpik_sure_s_ort": 4.522115997732427,
+   "kirpik_sure_s_medyan": 5.0,
+   "kirpik_sure_lt_1s": 43,
+   "kirpik_sure_lt_2_5s": 203,
+   "kirpik_sure_eq_5s": 1531,
+   "fold_ort_sessiz_cerceve": {
+    "1": 0.15825,
+    "2": 0.1518,
+    "3": 0.17205,
+    "4": 0.140675,
+    "5": 0.14725
+   },
+   "en_sessiz_5_sinif": [
+    [
+     "sneezing",
+     0.648
+    ],
+    [
+     "glass_breaking",
+     0.639
+    ],
+    [
+     "door_wood_knock",
+     0.491
+    ],
+    [
+     "coughing",
+     0.491
+    ],
+    [
+     "rooster",
+     0.48
+    ]
+   ],
+   "en_dolu_5_sinif": [
+    [
+     "airplane",
+     0.0
+    ],
+    [
+     "train",
+     0.0
+    ],
+    [
+     "church_bells",
+     0.0
+    ],
+    [
+     "wind",
+     0.0
+    ],
+    [
+     "rain",
+     0.0
+    ]
+   ]
+  },
+  "coklu_fold_src_klipleri": [
+   "2-131943-A-38.wav",
+   "2-134049-A-6.wav",
+   "3-131943-A-37.wav",
+   "3-134049-A-1.wav",
+   "4-209698-A-37.wav",
+   "4-234879-A-6.wav",
+   "5-209698-A-38.wav",
+   "5-234879-A-1.wav",
+   "5-234879-B-1.wav"
+  ]
+ },
+ "splits": {
+  "dizin": "splits/",
+  "dosya_sayisi": 126,
+  "split_parmakizi": "9a70ffc0e64141d9ee962301cc93fe5e37b389680b5a7c3815b07e888c0e9147",
+  "ic_icelik_ihlali": 0,
+  "ornek_rol_sayilari": {
+   "dev_split.csv": {
+    "egitim": 1200,
+    "ic_val": 400,
+    "kilitli_test": 400
+   },
+   "cv5_fold1.csv": {
+    "test": 400,
+    "egitim": 1600
+   },
+   "nested_fold1.csv": {
+    "test": 400,
+    "ic_val": 400,
+    "egitim": 1200
+   },
+   "lowres_k4_s0_fold1.csv": {
+    "egitim": 200
+   },
+   "lowres_k32_s0_fold1.csv": {
+    "egitim": 1600
+   },
+   "lowres_k16_s0_dev.csv": {
+    "egitim": 800
+   }
+  },
+  "kaynak_cesitliligi_ozet": {
+   "fold1_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "fold1_k8": {
+    "min": 8,
+    "ort": 8.0
+   },
+   "fold1_k16": {
+    "min": 11,
+    "ort": 15.76
+   },
+   "fold1_k32": {
+    "min": 11,
+    "ort": 24.34
+   },
+   "fold2_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "fold2_k8": {
+    "min": 8,
+    "ort": 8.0
+   },
+   "fold2_k16": {
+    "min": 12,
+    "ort": 15.78
+   },
+   "fold2_k32": {
+    "min": 12,
+    "ort": 24.52
+   },
+   "fold3_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "fold3_k8": {
+    "min": 8,
+    "ort": 8.0
+   },
+   "fold3_k16": {
+    "min": 12,
+    "ort": 15.82
+   },
+   "fold3_k32": {
+    "min": 12,
+    "ort": 24.4
+   },
+   "fold4_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "fold4_k8": {
+    "min": 8,
+    "ort": 8.0
+   },
+   "fold4_k16": {
+    "min": 11,
+    "ort": 15.84
+   },
+   "fold4_k32": {
+    "min": 11,
+    "ort": 24.62
+   },
+   "fold5_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "fold5_k8": {
+    "min": 8,
+    "ort": 8.0
+   },
+   "fold5_k16": {
+    "min": 11,
+    "ort": 15.82
+   },
+   "fold5_k32": {
+    "min": 11,
+    "ort": 24.36
+   },
+   "dev_k4": {
+    "min": 4,
+    "ort": 4.0
+   },
+   "dev_k8": {
+    "min": 7,
+    "ort": 7.98
+   },
+   "dev_k16": {
+    "min": 7,
+    "ort": 15.18
+   }
+  },
+  "split_parmakizi_eslesme": true
+ },
+ "uyarilar": [
+  "4 src_file (9 klip) birden fazla foldda - K2'de belgelenen bilinen istisna (farkli sinif etiketli); resmi foldlar korunur"
+ ],
+ "hatalar": [],
+ "sonuc": "GECTI"
+}

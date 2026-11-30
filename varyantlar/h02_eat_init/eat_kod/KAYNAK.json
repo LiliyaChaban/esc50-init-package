@@ -1,0 +1,32 @@
+{
+  "_aciklama": "eat_kod/ dosyalarinin kaynagi (deney-yurutucu, 2026-10-06). Dosyalar bayt bayt indirildi, DEGISTIRILMEDI. eat_adaptor.py import oncesi sha256'lari (CRLF->LF normalize) bu tabloya karsi dogrular; tutmazsa yukleme REDDEDILIR.",
+  "hf_repo": "worstchan/EAT-base_epoch30_finetune_AS2M",
+  "hf_rev": "60d61e8b2e9e5ba3be6860285de80cb7d625ccbb",
+  "hf_rev_tarih": "2025-05-06T10:00:44Z",
+  "hf_url_sablon": "https://huggingface.co/worstchan/EAT-base_epoch30_finetune_AS2M/resolve/60d61e8b2e9e5ba3be6860285de80cb7d625ccbb/<dosya>",
+  "lisans": "MIT — HF README.md on-bilgisi 'license: mit'. HF deposunda LICENSE dosyasi YOK; LICENSE metni yazarlarin GitHub deposundan (github.com/cwx-worst-one/EAT @ 06c1c34e2afd8dc35297e6d3815d31dbeec9d372, 'MIT License, Copyright (c) 2024 Wenxi Chen') alindi.",
+  "github_repo": "https://github.com/cwx-worst-one/EAT",
+  "github_commit": "06c1c34e2afd8dc35297e6d3815d31dbeec9d372",
+  "sha256": {
+    "eat_model.py": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37",
+    "model_core.py": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768",
+    "config.json": "1ef430641081c2dc8bb558aece34f278083b69b3701ac4dde36765f539781be9",
+    "configuration_eat.py": "761f19555f0d53aa7725ffb83a6e4eec652af97244134ea5147edca71be9b9e5",
+    "modeling_eat.py": "41eaf4b87923a56ef13899cbbe6d6ec9642d1f58db2e0b2661aae611eccfce9f",
+    "README.md": "492b57146adb0d3d1bf295b62203bbd1f9b26937591cc6a47470d8fc0a62db17",
+    "LICENSE": "f311fccd1f7ce6393cd743ab1135f62f9487e2d54f787b7d3399b6793df649c5"
+  },
+  "calisma_zamaninda_import_edilen": ["eat_model.py", "model_core.py"],
+  "agirlik": {
+    "dosya": "model.safetensors",
+    "url": "https://huggingface.co/worstchan/EAT-base_epoch30_finetune_AS2M/resolve/60d61e8b2e9e5ba3be6860285de80cb7d625ccbb/model.safetensors",
+    "sha256_hf_lfs_oid": "5fa59385650eeb7b6c74414461306e055d943523cd7206c181e2d329969fff1b",
+    "boyut_bayt": 361533396,
+    "hf_api_parametre_F32": 90379535
+  },
+  "dogrulama_icin_okunan_github_dosyalari": {
+    "data/raw_audio_dataset.py": "2ccfc96358bfa7392c6b33ee2146d6984cecd79da16bd6bbc31f7720514d30c6",
+    "models/base.py": "473773527284617c035f29adc324ed9ac60af552f36860533d7f720774d1b0de",
+    "scripts/finetuning_ESC50.sh": "a3a4752134ac4ab406eb409f832df6e30b773473a1faf2c9e460371a41b08809"
+  }
+}

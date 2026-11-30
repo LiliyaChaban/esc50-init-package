@@ -1,0 +1,18 @@
+# data and weights are downloaded by the scripts, never committed
+data/ESC-50-master/
+data/ESC-50-master.zip
+data/hf_cache/
+*.pth
+*.safetensors
+# run outputs and caches
+runs/
+onbellek/
+colab/*.zip
+# environments
+env/.venv/
+.venv/
+__pycache__/
+*.pyc
+# secrets
+kaggle.json
+.env

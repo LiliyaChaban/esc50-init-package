@@ -1,0 +1,109 @@
+{
+  "hf_repo": "worstchan/EAT-base_epoch30_pretrain",
+  "hf_rev": "6eb95936bf1061cacee1c0b89404a1aca9a3c62a",
+  "url": "https://huggingface.co/worstchan/EAT-base_epoch30_pretrain/resolve/6eb95936bf1061cacee1c0b89404a1aca9a3c62a/model.safetensors",
+  "dosya": "data\\hf_cache\\eat\\6eb95936bf1061cacee1c0b89404a1aca9a3c62a\\model.safetensors",
+  "dosya_sha256": "8623072d09aac4f3ad1168b4fed3a24e4f68fe1da25b9fe733375efb237e5f48",
+  "sha256_pin_esit": true,
+  "boyut_bayt": 359905840,
+  "tensor_parmakizi": "c6069fb35e47f29a3461a4975d23d774993e949dd74106f23e2fd9ad729e6726",
+  "tensor_sayisi": 150,
+  "param_ckpt_toplam": 89972736,
+  "h02_tensor_parmakizi": "428c07c1b354e03bbfcac27fff69bc525b81d301f50dd4cffdc82788919befe8",
+  "parmakizi_h02den_farkli": true,
+  "kod_sha256": {
+    "eat_model.py": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37",
+    "model_core.py": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768"
+  },
+  "yukleme_raporu_adaptor": {
+    "ckpt": "data\\hf_cache\\eat\\6eb95936bf1061cacee1c0b89404a1aca9a3c62a\\model.safetensors",
+    "ckpt_anahtar_sayisi": 150,
+    "model_variant": "pretrain",
+    "eksik": [],
+    "artan": [],
+    "atilan_as2m_bas": [],
+    "bas_disi_eksik_sayisi": 0,
+    "bas_disi_artan_sayisi": 0,
+    "yuklenen_tensor": 150,
+    "konum_gommesi_ckpt_ile_sincos_esit": true,
+    "konum_gommesi_ckpt_ile_sincos_maks_fark": 6.1034923419356346e-05,
+    "yeni_bas": [
+      "mlp_head.0.weight",
+      "mlp_head.0.bias",
+      "mlp_head.1.weight",
+      "mlp_head.1.bias"
+    ],
+    "belirtec_sayisi": 257,
+    "param_toplam": 90012722,
+    "param_egitilebilir": 85294130
+  },
+  "goreli_fark_h02_ckpt": {
+    "yapildi": true,
+    "ortak_tensor": 150,
+    "sekil_farkli": [],
+    "yalniz_h02de": [
+      "fc_norm.bias",
+      "fc_norm.weight",
+      "head.bias",
+      "head.weight"
+    ],
+    "yalniz_sslde": [],
+    "medyan": 0.05721789970993996,
+    "min": 0.0,
+    "maks": 0.701238214969635,
+    "sifir_fark": [
+      "fixed_positional_encoder.positions"
+    ],
+    "en_kucuk5": [
+      [
+        0.0,
+        "fixed_positional_encoder.positions"
+      ],
+      [
+        0.003697953885421157,
+        "blocks.0.norm1.weight"
+      ],
+      [
+        0.004358331672847271,
+        "blocks.0.attn.qkv.bias"
+      ],
+      [
+        0.00498157599940896,
+        "blocks.0.norm1.bias"
+      ],
+      [
+        0.005026355851441622,
+        "blocks.1.norm1.weight"
+      ]
+    ],
+    "en_buyuk5": [
+      [
+        0.4976414442062378,
+        "blocks.11.mlp.fc1.weight"
+      ],
+      [
+        0.5722541809082031,
+        "blocks.11.attn.proj.bias"
+      ],
+      [
+        0.5850595831871033,
+        "blocks.11.mlp.fc1.bias"
+      ],
+      [
+        0.5967799425125122,
+        "blocks.11.norm1.bias"
+      ],
+      [
+        0.701238214969635,
+        "blocks.10.attn.qkv.bias"
+      ]
+    ]
+  },
+  "normalizasyon": {
+    "mean": -4.268,
+    "std": 4.569,
+    "formul": "(x-mean)/(2*std)"
+  },
+  "mekanik_dur": [],
+  "zaman": "2026-10-06T15:33:03"
+}

@@ -1,0 +1,484 @@
+{
+ "uretim": "2026-10-08T00:38:39",
+ "uretici": "deney-gelistirici (makale-uret Faz 1.5)",
+ "betik": "scripts/k5_fold_duyarlilik.py",
+ "betik_sha256": "8c362437a65108a4e5a84fff8ca196a8aab5f1d24139f5ed1b5a1f1ca41ff5ad",
+ "ortak_modul": "scripts/k5_ortak.py",
+ "ortak_modul_sha256": "8a323b7b7a9cd44c210d751eea900a6c379655cc3e10c512086f27d96e0f65a5",
+ "onkayit_durumu": "VERI_MANIFESTI_TAAHHUDU_ONKAYIT_DISI",
+ "etiket": "on-kayitsiz, kesif/betimsel (makale icin sonradan eklendi - deney-gelistirici)",
+ "girdiler": [
+  {
+   "yol": "data/data_manifest.md",
+   "sha256": "902ccd7a8b80e06a9fc3723d155513b545ec68a0b3097b2afe9d1e06133f3411"
+  },
+  {
+   "yol": "runs/20261006-221910_AST-P-k16-test_s0/metrics.json",
+   "sha256": "0f94430fae4f22e3cd612a19c2455d1d9e2c4c12e271d356e479e7e52ac777b1"
+  },
+  {
+   "yol": "runs/20261006-221910_AST-P-k16-test_s0/preds.csv",
+   "sha256": "7dc34d1f212796f46f0738d4d4ac2c0de7bed7840f6fd32e25672e6c5452887a"
+  },
+  {
+   "yol": "runs/20261006-230837_H02-k16-test_s0/metrics.json",
+   "sha256": "bfcb29807526c6c2778e79190fec82436d0eb560172308d6fef880db01a08221"
+  },
+  {
+   "yol": "runs/20261006-230837_H02-k16-test_s0/preds.csv",
+   "sha256": "82f1b0a16e6e6ce78f71cc0b5c0d92f0d8ea5c6d63123edc8543e54d7e2400f0"
+  },
+  {
+   "yol": "runs/20261006-233451_AST-P-k16-test_s1/metrics.json",
+   "sha256": "b86c96ccd85510df169192729c86965bd0a0449bdc4b7d5a228783a88b3bd5b4"
+  },
+  {
+   "yol": "runs/20261006-233451_AST-P-k16-test_s1/preds.csv",
+   "sha256": "47398c00897dd7ccae99627fcd6310fe70452b3b70c4d76996b71d27760fcf89"
+  },
+  {
+   "yol": "runs/20261007-003659_H02-k16-test_s1/metrics.json",
+   "sha256": "29f804df16da40a1b94b4b5d10e3aeeb5c12fd6372d079dd8ba980f83321aba0"
+  },
+  {
+   "yol": "runs/20261007-003659_H02-k16-test_s1/preds.csv",
+   "sha256": "e381cdb9307815fe76a0bde9e42a932c1fafb39f38a291f89d0ec8bbcde5572f"
+  },
+  {
+   "yol": "runs/20261007-011018_AST-P-k16-test_s2/metrics.json",
+   "sha256": "d3a0663c2b88b9376e1e5b57228eda850f2e6dcf0c95c39cb79a35420d23193b"
+  },
+  {
+   "yol": "runs/20261007-011018_AST-P-k16-test_s2/preds.csv",
+   "sha256": "d190471d9bb64dd5b37a3c29303af12c334bbc9106026886013ceee222ccaa87"
+  },
+  {
+   "yol": "runs/20261007-021225_H02-k16-test_s2/metrics.json",
+   "sha256": "155ba0992a6d6d411fb0de9dd602c371a69e9d69acdd7107f0f327c72510d631"
+  },
+  {
+   "yol": "runs/20261007-021225_H02-k16-test_s2/preds.csv",
+   "sha256": "9096e09638b24dc3e7fd9838cc6957e4d15502e4b588d9fac1a86535642fed25"
+  },
+  {
+   "yol": "runs/20261007-113328_AST-P-k4-test_s0/metrics.json",
+   "sha256": "a7af9de33171b03cad55d87cbc1c69d782fabf2e75b03db4b31fe6ea75ff37b9"
+  },
+  {
+   "yol": "runs/20261007-113328_AST-P-k4-test_s0/preds.csv",
+   "sha256": "b2d0e2918810549452c6672c6ab5a361fdfddfdbbd867b423753029d5706d624"
+  },
+  {
+   "yol": "runs/20261007-120008_H02-k4-test_s0/metrics.json",
+   "sha256": "353e03451870a4abc6000560890bf32c16b1064f80e1b6a97de42fd3a37b0fc0"
+  },
+  {
+   "yol": "runs/20261007-120008_H02-k4-test_s0/preds.csv",
+   "sha256": "b36dcc264dbc63fcd9a7628aed0ccac3fc5434cf62e9082857f5df78a23c8b33"
+  },
+  {
+   "yol": "runs/20261007-121723_AST-P-k4-test_s1/metrics.json",
+   "sha256": "47d2eb91786151eee0e179401ecf36043ab0669fd2d350980da41ecb04d28a2b"
+  },
+  {
+   "yol": "runs/20261007-121723_AST-P-k4-test_s1/preds.csv",
+   "sha256": "f319c7d70d834248cf2f9e85145491ea7546f990e76ef1671a32bf0adc408407"
+  },
+  {
+   "yol": "runs/20261007-125046_H02-k4-test_s1/metrics.json",
+   "sha256": "61df315cc28e6bb386f7ce0142f43e9e848b442e6f6fd7ad704f97eb3080d142"
+  },
+  {
+   "yol": "runs/20261007-125046_H02-k4-test_s1/preds.csv",
+   "sha256": "390fbff12c1596c758376dd2d60dc3a56240ac33de555711c749793888b062f6"
+  },
+  {
+   "yol": "runs/20261007-131227_AST-P-k4-test_s2/metrics.json",
+   "sha256": "3132e15bca835584588898cdddc91be70679184fb7bbd86033d1730ef96d3409"
+  },
+  {
+   "yol": "runs/20261007-131227_AST-P-k4-test_s2/preds.csv",
+   "sha256": "80d90d78ed795f0d8149ae3212f41e292385d6a2fa13821a0aaf4375bad306c5"
+  },
+  {
+   "yol": "runs/20261007-134531_H02-k4-test_s2/metrics.json",
+   "sha256": "e5ef7d8a42e63ed29176b1ec81b21f0ccab07f414613af2fd500104b8d0c3a09"
+  },
+  {
+   "yol": "runs/20261007-134531_H02-k4-test_s2/preds.csv",
+   "sha256": "1d2d170207649e5b76fd05c61209d3a1443a354cf3baecce6c29c04680d48a77"
+  },
+  {
+   "yol": "runs/20261007-140653_AST-P-k8-test_s0/metrics.json",
+   "sha256": "f26eef2f41e64a1ba6d6b4239ca4574f93cf89cc2cb2de4df6515b39b77720de"
+  },
+  {
+   "yol": "runs/20261007-140653_AST-P-k8-test_s0/preds.csv",
+   "sha256": "44a81ac7756e5e09a7810ffb60a35a544541f9b6f4a973e9553ed22f3d8c134c"
+  },
+  {
+   "yol": "runs/20261007-144942_H02-k8-test_s0/metrics.json",
+   "sha256": "eb03442e867b3a6f9f5db319706842c37e80ecf98c1f27632b2ae19a7ef004ce"
+  },
+  {
+   "yol": "runs/20261007-144942_H02-k8-test_s0/preds.csv",
+   "sha256": "9bd5c1019ce3b1e18683c1eccac93030c375b585504b17cac5d95561cb75c21b"
+  },
+  {
+   "yol": "runs/20261007-151424_AST-P-k8-test_s1/metrics.json",
+   "sha256": "b6350c2466edde4a25fc788d8e4246a36b837f2ee7b35eee80494eaca3c8dde6"
+  },
+  {
+   "yol": "runs/20261007-151424_AST-P-k8-test_s1/preds.csv",
+   "sha256": "bad9e70c3579e1a951e218cb80c183264d7488f258506d76a5f05e66058aa25a"
+  },
+  {
+   "yol": "runs/20261007-155700_H02-k8-test_s1/metrics.json",
+   "sha256": "1e42ef02c61a036a3b7bced2f18afc41d889eeda225da48db8e66eb16c1ec3cc"
+  },
+  {
+   "yol": "runs/20261007-155700_H02-k8-test_s1/preds.csv",
+   "sha256": "1110e1300a87b47887990f690779a2fb6304ab5a4e0dc6dffcc7ca6630172158"
+  },
+  {
+   "yol": "runs/20261007-162202_AST-P-k8-test_s2/metrics.json",
+   "sha256": "23f0cee6d9e0381b937d4667e798d2999bbe2c09f19ef3f4e9dfe21c20efaf9e"
+  },
+  {
+   "yol": "runs/20261007-162202_AST-P-k8-test_s2/preds.csv",
+   "sha256": "5e4cd2d5f4ad3b08680843ebb1e9bcdaf18e70a70fb554f8cbe78fc92ed7be1e"
+  },
+  {
+   "yol": "runs/20261007-170435_H02-k8-test_s2/metrics.json",
+   "sha256": "0406cda92c34e18600dc46710de275e34274a19ae75a8ce4a0d0d6c0423ef9c3"
+  },
+  {
+   "yol": "runs/20261007-170435_H02-k8-test_s2/preds.csv",
+   "sha256": "67381706a94445eec1958277dc098a3b51244b451785b1d4e2792b3344525936"
+  },
+  {
+   "yol": "sonuclar/k5-analiz.json",
+   "sha256": "8f11db930ae4b4a7870fc76784dce3a5a04315af6609b14376eeb2f8149db2b0"
+  },
+  {
+   "yol": "sonuclar/k5-ikincil.json",
+   "sha256": "1cee85983c1302dd320c865c63fae05e69a7bc4e0e260848eefca8a1283f7093"
+  }
+ ],
+ "taahhut_kaynagi": "data/data_manifest.md:56,157",
+ "aciklama": "Fold 4 K4'te ic-val olarak secimde goruldu; fold 5 hicbir secimde kullanilmadi. Betimsel duyarlilik satiri; p-degeri yok (Holm ailesi genisletilmez; fold5'te n=3 seed tek test fold'unu paylasir).",
+ "csv": "sonuclar/k5-fold-duyarlilik.csv",
+ "csv_sha256": "637a3da873b69706a4120d22d7be3a1b97ec66ae5202f0278438b4199c87a9f2",
+ "csv_sema": {
+  "k": "4|8|16",
+  "kol": "AST-P|H02|D_H02_eksi_ASTP",
+  "gorunum": [
+   "5fold",
+   "fold5",
+   "fold4_haric"
+  ],
+  "birim": "oran (dogruluk) | puan (D = 100*(H02-AST-P), ayni seed)",
+  "s0..s2": "seed degerleri",
+  "ort/sd/min/maks": "3 seed ozeti (sd ddof=1)",
+  "pozitif_seed": "yalniz D satirlarinda; d_s>0 olan seed sayisi"
+ },
+ "uzlasma": {
+  "kontrol_sayisi": 156,
+  "tolerans": 1e-09,
+  "ihlaller": [],
+  "gecti": true
+ },
+ "k": {
+  "4": {
+   "5fold": {
+    "AST-P": {
+     "seed": [
+      0.7905,
+      0.7835,
+      0.7795
+     ],
+     "ort": 0.7845
+    },
+    "H02": {
+     "seed": [
+      0.8675,
+      0.8685,
+      0.8644999999999999
+     ],
+     "ort": 0.8668333333333335
+    },
+    "D_puan": {
+     "seed": [
+      7.700000000000006,
+      8.500000000000007,
+      8.499999999999996
+     ],
+     "ort": 8.233333333333336,
+     "sd": 0.46188021535169793,
+     "min": 7.700000000000006,
+     "maks": 8.500000000000007,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.05
+   },
+   "fold5": {
+    "AST-P": {
+     "seed": [
+      0.7875,
+      0.77,
+      0.8075
+     ],
+     "ort": 0.7883333333333334
+    },
+    "H02": {
+     "seed": [
+      0.86,
+      0.88,
+      0.8925
+     ],
+     "ort": 0.8775
+    },
+    "D_puan": {
+     "seed": [
+      7.250000000000001,
+      10.999999999999998,
+      8.499999999999996
+     ],
+     "ort": 8.916666666666666,
+     "sd": 1.9094065395649324,
+     "min": 7.250000000000001,
+     "maks": 10.999999999999998,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.25
+   },
+   "fold4_haric": {
+    "AST-P": {
+     "seed": [
+      0.7881250000000001,
+      0.783125,
+      0.774375
+     ],
+     "ort": 0.781875
+    },
+    "H02": {
+     "seed": [
+      0.8575,
+      0.8624999999999999,
+      0.874375
+     ],
+     "ort": 0.8647916666666666
+    },
+    "D_puan": {
+     "seed": [
+      6.9374999999999964,
+      7.937499999999997,
+      9.999999999999998
+     ],
+     "ort": 8.291666666666664,
+     "sd": 1.5616664443258477,
+     "min": 6.9374999999999964,
+     "maks": 9.999999999999998,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.0625
+   },
+   "fark_D_fold5_eksi_5fold_puan": 0.68333333333333,
+   "fark_D_fold4haric_eksi_5fold_puan": 0.05833333333332824
+  },
+  "8": {
+   "5fold": {
+    "AST-P": {
+     "seed": [
+      0.8935000000000001,
+      0.9045,
+      0.8879999999999999
+     ],
+     "ort": 0.8953333333333333
+    },
+    "H02": {
+     "seed": [
+      0.937,
+      0.9410000000000001,
+      0.9400000000000001
+     ],
+     "ort": 0.9393333333333334
+    },
+    "D_puan": {
+     "seed": [
+      4.349999999999998,
+      3.650000000000009,
+      5.200000000000015
+     ],
+     "ort": 4.4000000000000075,
+     "sd": 0.7762087348130049,
+     "min": 3.650000000000009,
+     "maks": 5.200000000000015,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.05
+   },
+   "fold5": {
+    "AST-P": {
+     "seed": [
+      0.87,
+      0.91,
+      0.8975
+     ],
+     "ort": 0.8925000000000001
+    },
+    "H02": {
+     "seed": [
+      0.92,
+      0.935,
+      0.9375
+     ],
+     "ort": 0.9308333333333333
+    },
+    "D_puan": {
+     "seed": [
+      5.000000000000004,
+      2.500000000000002,
+      4.0000000000000036
+     ],
+     "ort": 3.833333333333337,
+     "sd": 1.2583057392117927,
+     "min": 2.500000000000002,
+     "maks": 5.000000000000004,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.25
+   },
+   "fold4_haric": {
+    "AST-P": {
+     "seed": [
+      0.885,
+      0.904375,
+      0.8875
+     ],
+     "ort": 0.8922916666666666
+    },
+    "H02": {
+     "seed": [
+      0.9325,
+      0.94125,
+      0.938125
+     ],
+     "ort": 0.9372916666666667
+    },
+    "D_puan": {
+     "seed": [
+      4.749999999999998,
+      3.687499999999999,
+      5.0625000000000036
+     ],
+     "ort": 4.5,
+     "sd": 0.7207851621669262,
+     "min": 3.687499999999999,
+     "maks": 5.0625000000000036,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.0625
+   },
+   "fark_D_fold5_eksi_5fold_puan": -0.5666666666666704,
+   "fark_D_fold4haric_eksi_5fold_puan": 0.09999999999999254
+  },
+  "16": {
+   "5fold": {
+    "AST-P": {
+     "seed": [
+      0.9355,
+      0.9275,
+      0.9350000000000002
+     ],
+     "ort": 0.9326666666666666
+    },
+    "H02": {
+     "seed": [
+      0.9615,
+      0.9605,
+      0.9594999999999999
+     ],
+     "ort": 0.9605
+    },
+    "D_puan": {
+     "seed": [
+      2.6000000000000023,
+      3.300000000000003,
+      2.4499999999999744
+     ],
+     "ort": 2.7833333333333266,
+     "sd": 0.4536885862938839,
+     "min": 2.4499999999999744,
+     "maks": 3.300000000000003,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.05
+   },
+   "fold5": {
+    "AST-P": {
+     "seed": [
+      0.9175,
+      0.92,
+      0.9175
+     ],
+     "ort": 0.9183333333333333
+    },
+    "H02": {
+     "seed": [
+      0.95,
+      0.95,
+      0.935
+     ],
+     "ort": 0.945
+    },
+    "D_puan": {
+     "seed": [
+      3.2499999999999973,
+      2.9999999999999916,
+      1.750000000000007
+     ],
+     "ort": 2.6666666666666656,
+     "sd": 0.8036375634160727,
+     "min": 1.750000000000007,
+     "maks": 3.2499999999999973,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.25
+   },
+   "fold4_haric": {
+    "AST-P": {
+     "seed": [
+      0.9325,
+      0.928125,
+      0.93125
+     ],
+     "ort": 0.930625
+    },
+    "H02": {
+     "seed": [
+      0.9593750000000001,
+      0.9606250000000001,
+      0.955
+     ],
+     "ort": 0.9583333333333334
+    },
+    "D_puan": {
+     "seed": [
+      2.6875000000000093,
+      3.2500000000000084,
+      2.374999999999994
+     ],
+     "ort": 2.770833333333337,
+     "sd": 0.44341243028735566,
+     "min": 2.374999999999994,
+     "maks": 3.2500000000000084,
+     "pozitif_seed": 3
+    },
+    "klip_basina_puan": 0.0625
+   },
+   "fark_D_fold5_eksi_5fold_puan": -0.11666666666666092,
+   "fark_D_fold4haric_eksi_5fold_puan": -0.01249999999998952
+  }
+ }
+}

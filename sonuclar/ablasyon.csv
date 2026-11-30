@@ -1,0 +1,13 @@
+bolum,satir,degisiklik,ebeveyn,n,ort,std,delta_puan_vs_ebeveyn,p_eslestirilmis,ga95_alt_puan,ga95_ust_puan,karar,kaynak
+dev,H00-k8,AST-P tarifi (taban),—,5,0.913,0.01408,,,,,TABAN,tahlil-tur1 §1.1
+dev,H02,init: AST-P -> EAT-base AS-2M (+ as2m on-ucu),H00-k8,5,0.949,0.00548,3.6,0.0015,2.309,4.891,TUT,tahlil-tur2 §1.3
+dev,H04,init: EAT SSL-only (AS-2M denetimli adim geri alindi),H02,5,0.663,0.02301,-28.6,2e-05,-31.962,-25.238,OLDUR + L1 + (C) tarif uyumsuzlugu,"tahlil-tur2 §3 (karar n=3: -26.67, p=0.0002); D' vs H00-k8 -25.00 GA[-28.98,-21.02]"
+dev,H05,on-uc: as2m -> ESC-50 normalizasyonu (-6.627/5.359),H02,3,0.94083,0.0052,-0.5,0.36754,,,OLDUR,tahlil-tur2 §2
+dev,H01,MixUp 0.5 + soft-CE,H00-k8,3,0.89667,0.01843,-1.0,0.12012,,,OLDUR,tahlil-tur2 §1.1
+dev,H03,SpecAugment freqm 24 -> 48,H00-k8,5,0.914,0.01537,0.1,0.64826,,,OLDUR (asama 2),tahlil-tur2 §1.2
+test,AST-P-k4,AST-P tarifi (ablasyon = H02'nin tek degisikligi geri alinmis),—,3,0.7845,0.00557,,,,,BASELINE,k5-analiz.json
+test,H02-k4,init: AST-P -> EAT-base AS-2M (+ as2m on-ucu),AST-P-k4,3,0.86683,0.00208,8.23333,0.00105,7.08596,9.38071,GECTI (p_Holm=0.0031),k5-analiz.json
+test,AST-P-k8,AST-P tarifi (ablasyon = H02'nin tek degisikligi geri alinmis),—,3,0.89533,0.0084,,,,,BASELINE,k5-analiz.json
+test,H02-k8,init: AST-P -> EAT-base AS-2M (+ as2m on-ucu),AST-P-k8,3,0.93933,0.00208,4.4,0.01021,2.47179,6.32821,GECTI (p_Holm=0.0175),k5-analiz.json
+test,AST-P-k16,AST-P tarifi (ablasyon = H02'nin tek degisikligi geri alinmis),—,3,0.93267,0.00448,,,,,BASELINE,k5-analiz.json
+test,H02-k16,init: AST-P -> EAT-base AS-2M (+ as2m on-ucu),AST-P-k16,3,0.9605,0.001,2.78333,0.00874,1.65631,3.91036,GECTI (p_Holm=0.0175),k5-analiz.json

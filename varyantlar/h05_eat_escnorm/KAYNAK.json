@@ -1,0 +1,20 @@
+{
+  "_aciklama": "H05 normalizasyon sabitlerinin kaynagi (deney-yurutucu, 2026-10-06). Kart hipotezler/H05.md 'Uygulama notu': 'KAYNAK.json'a esc50_norm_kaynak eklenir'. varyantlar/h02_eat_init/ DEGISMEZ (kart) -> kayit bu dizinde. Kod yok; uygulama yalniz kopru argumani `--eat-norm esc50` (scripts/rakip_kos.py EAT_NORM_ESC50).",
+  "esc50_norm_kaynak": "raw_audio_dataset.py:418-421 @06c1c34",
+  "github_repo": "https://github.com/cwx-worst-one/EAT",
+  "github_commit": "06c1c34e2afd8dc35297e6d3815d31dbeec9d372",
+  "dosya": "data/raw_audio_dataset.py",
+  "dosya_sha256_lf": "2ccfc96358bfa7392c6b33ee2146d6984cecd79da16bd6bbc31f7720514d30c6",
+  "dosya_sha256_h02_kaynak_ile_esit": true,
+  "satirlar_birebir": {
+    "418": "            # global normalization for ESC-50",
+    "419": "            if self.esc50_eval:",
+    "420": "                self.norm_mean = -6.627",
+    "421": "                self.norm_std = 5.359"
+  },
+  "formul_satir_428": "feats = (feats - self.norm_mean) / (self.norm_std * 2)",
+  "kopru_sabiti": {"dataset_mean": -6.627, "dataset_std": 5.359},
+  "h02_degeri": {"dataset_mean": -4.268, "dataset_std": 4.569, "kaynak": "ayni dosya :415-416 'global normalization for AS'"},
+  "ast_resmi_esc50_sabiti": {"dataset_mean": -6.6268077, "dataset_std": 5.358466, "kaynak": "YuanGongND/ast@31088be egs/esc50/run_esc.sh (4. ondaliga kadar ayni; kart 'Sari not')"},
+  "dogrulama_zamani": "2026-10-06T15:20"
+}

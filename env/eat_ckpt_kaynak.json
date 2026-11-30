@@ -1,0 +1,201 @@
+{
+  "hf_repo": "worstchan/EAT-base_epoch30_finetune_AS2M",
+  "hf_rev": "60d61e8b2e9e5ba3be6860285de80cb7d625ccbb",
+  "url": "https://huggingface.co/worstchan/EAT-base_epoch30_finetune_AS2M/resolve/60d61e8b2e9e5ba3be6860285de80cb7d625ccbb/model.safetensors",
+  "dosya": "data\\hf_cache\\eat\\60d61e8b2e9e5ba3be6860285de80cb7d625ccbb\\model.safetensors",
+  "dosya_sha256": "5fa59385650eeb7b6c74414461306e055d943523cd7206c181e2d329969fff1b",
+  "sha256_pin_esit": true,
+  "boyut_bayt": 361533396,
+  "tensor_parmakizi": "428c07c1b354e03bbfcac27fff69bc525b81d301f50dd4cffdc82788919befe8",
+  "tensor_sayisi": 154,
+  "param_ckpt_toplam": 90379535,
+  "kod_sha256": {
+    "eat_model.py": "9a836c65a7e02e7b3df80cca93324ff96d50b3c380a777c393803671e17faf37",
+    "model_core.py": "f0157ab1d7f59e07db6da9d7845099dac7b818e1ea69322936da83364d8a2768"
+  },
+  "yukleme_raporu_adaptor": {
+    "ckpt": "data\\hf_cache\\eat\\60d61e8b2e9e5ba3be6860285de80cb7d625ccbb\\model.safetensors",
+    "ckpt_anahtar_sayisi": 154,
+    "model_variant": "pretrain",
+    "eksik": [],
+    "artan": [
+      "fc_norm.bias",
+      "fc_norm.weight",
+      "head.bias",
+      "head.weight"
+    ],
+    "atilan_as2m_bas": [
+      "fc_norm.bias",
+      "fc_norm.weight",
+      "head.bias",
+      "head.weight"
+    ],
+    "bas_disi_eksik_sayisi": 0,
+    "bas_disi_artan_sayisi": 0,
+    "yuklenen_tensor": 150,
+    "konum_gommesi_ckpt_ile_sincos_esit": false,
+    "konum_gommesi_ckpt_ile_sincos_maks_fark": 6.1034923419356346e-05,
+    "yeni_bas": [
+      "mlp_head.0.weight",
+      "mlp_head.0.bias",
+      "mlp_head.1.weight",
+      "mlp_head.1.bias"
+    ],
+    "belirtec_sayisi": 257,
+    "param_toplam": 90012722,
+    "param_egitilebilir": 85294130
+  },
+  "normalizasyon": {
+    "mean": -4.268,
+    "std": 4.569,
+    "formul": "(x-mean)/(2*std)"
+  },
+  "zaman": "2026-10-06T10:39:14",
+  "saglik_as2m_basi": {
+    "yukleme": {
+      "eksik": [],
+      "artan": [],
+      "bas_disi_eksik_sayisi": 0,
+      "bas_disi_artan_sayisi": 0
+    },
+    "klipler": {
+      "1-100032-A-0.wav": {
+        "esc50_sinif": "dog",
+        "ilk3_T1024": [
+          [
+            "Bark",
+            0.418
+          ],
+          [
+            "Dog",
+            0.406
+          ],
+          [
+            "Animal",
+            0.351
+          ]
+        ],
+        "ilk3_T512": [
+          [
+            "Dog",
+            0.471
+          ],
+          [
+            "Animal",
+            0.335
+          ],
+          [
+            "Domestic animals, pets",
+            0.322
+          ]
+        ],
+        "mantikli_T1024": true,
+        "mantikli_T512": true
+      },
+      "1-100038-A-14.wav": {
+        "esc50_sinif": "chirping_birds",
+        "ilk3_T1024": [
+          [
+            "Bird",
+            0.819
+          ],
+          [
+            "Chirp, tweet",
+            0.603
+          ],
+          [
+            "Bird vocalization, bird call, bird song",
+            0.579
+          ]
+        ],
+        "ilk3_T512": [
+          [
+            "Bird",
+            0.78
+          ],
+          [
+            "Chirp, tweet",
+            0.586
+          ],
+          [
+            "Bird vocalization, bird call, bird song",
+            0.533
+          ]
+        ],
+        "mantikli_T1024": true,
+        "mantikli_T512": true
+      },
+      "1-115545-A-48.wav": {
+        "esc50_sinif": "fireworks",
+        "ilk3_T1024": [
+          [
+            "Fireworks",
+            0.411
+          ],
+          [
+            "Firecracker",
+            0.392
+          ],
+          [
+            "Artillery fire",
+            0.1
+          ]
+        ],
+        "ilk3_T512": [
+          [
+            "Firecracker",
+            0.348
+          ],
+          [
+            "Fireworks",
+            0.299
+          ],
+          [
+            "Explosion",
+            0.204
+          ]
+        ],
+        "mantikli_T1024": true,
+        "mantikli_T512": true
+      },
+      "1-17367-A-10.wav": {
+        "esc50_sinif": "rain",
+        "ilk3_T1024": [
+          [
+            "Rain",
+            0.895
+          ],
+          [
+            "Rain on surface",
+            0.763
+          ],
+          [
+            "Raindrop",
+            0.566
+          ]
+        ],
+        "ilk3_T512": [
+          [
+            "Rain",
+            0.853
+          ],
+          [
+            "Rain on surface",
+            0.7
+          ],
+          [
+            "Raindrop",
+            0.472
+          ]
+        ],
+        "mantikli_T1024": true,
+        "mantikli_T512": true
+      }
+    },
+    "normalizasyon": [
+      -4.268,
+      4.569
+    ],
+    "mantikli_T512": "4/4"
+  }
+}

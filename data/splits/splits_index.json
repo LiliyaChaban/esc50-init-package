@@ -1,0 +1,1550 @@
+{
+ "uretim": "scripts/veri_hazirla.py",
+ "kural": {
+  "dev_split": "egitim=fold[1, 2, 3], ic_val=fold4, kilitli_test=fold5 (dongu boyunca bakilmaz)",
+  "cv5_fold{F}": "resmi 5-fold CV: test=fold F, egitim=diger 4 fold (final, bir kez)",
+  "nested_fold{F}": "test=fold F, ic_val=fold (F mod 5)+1, egitim=kalan 3 fold",
+  "lowres_k{K}_s{S}_fold{F}": "havuz=fold F disindaki 4 fold (sinif basi 32); sinif basi K klip",
+  "lowres_k{K}_s{S}_dev": "havuz=dev egitim foldlari 1-3 (sinif basi 24); K<=16",
+  "secim": "RNG yok; src_file gruplari ve klipler sha256('{seed}|{baglam}|src|{src_file}') / sha256('{seed}|{baglam}|clip|{filename}') ile siralanir; round-robin (once her kaynaktan 1 klip); K alt kumesi siralamanin ilk K'si -> k4 c k8 c k16 c k32",
+  "seedler": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "K": [
+   4,
+   8,
+   16,
+   32
+  ]
+ },
+ "ic_icelik_ihlali": 0,
+ "kaynak_cesitliligi": {
+  "fold1_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "fold1_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   }
+  ],
+  "fold1_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.76
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.76
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.76
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.76
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.76
+   }
+  ],
+  "fold1_k32": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.34
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.34
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.34
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.34
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.34
+   }
+  ],
+  "fold2_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "fold2_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   }
+  ],
+  "fold2_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.78
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.78
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.78
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.78
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.78
+   }
+  ],
+  "fold2_k32": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.52
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.52
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.52
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.52
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.52
+   }
+  ],
+  "fold3_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "fold3_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   }
+  ],
+  "fold3_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   }
+  ],
+  "fold3_k32": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.4
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.4
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.4
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.4
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 12,
+    "sinif_basi_farkli_kaynak_ort": 24.4
+   }
+  ],
+  "fold4_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "fold4_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   }
+  ],
+  "fold4_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.84
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.84
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.84
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.84
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.84
+   }
+  ],
+  "fold4_k32": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.62
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.62
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.62
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.62
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.62
+   }
+  ],
+  "fold5_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "fold5_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 8,
+    "sinif_basi_farkli_kaynak_ort": 8.0
+   }
+  ],
+  "fold5_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 15.82
+   }
+  ],
+  "fold5_k32": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.36
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.36
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.36
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.36
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 11,
+    "sinif_basi_farkli_kaynak_ort": 24.36
+   }
+  ],
+  "dev_k4": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 4,
+    "sinif_basi_farkli_kaynak_ort": 4.0
+   }
+  ],
+  "dev_k8": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 7.98
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 7.98
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 7.98
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 7.98
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 7.98
+   }
+  ],
+  "dev_k16": [
+   {
+    "seed": 0,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 15.18
+   },
+   {
+    "seed": 1,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 15.18
+   },
+   {
+    "seed": 2,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 15.18
+   },
+   {
+    "seed": 3,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 15.18
+   },
+   {
+    "seed": 4,
+    "sinif_basi_farkli_kaynak_min": 7,
+    "sinif_basi_farkli_kaynak_ort": 15.18
+   }
+  ]
+ },
+ "split_parmakizi": "9a70ffc0e64141d9ee962301cc93fe5e37b389680b5a7c3815b07e888c0e9147",
+ "dosyalar": {
+  "dev_split.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1200,
+    "ic_val": 400,
+    "kilitli_test": 400
+   },
+   "sha256": "e889db6b9569994861af9d91c5b92bac801bad1978536dfd23c559f5d29323f8"
+  },
+  "cv5_fold1.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "test": 400,
+    "egitim": 1600
+   },
+   "sha256": "ad11ae54a5c51308d40e00b62410bc0b6c843a86bc726a3134a05dffeab166ca"
+  },
+  "nested_fold1.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "test": 400,
+    "ic_val": 400,
+    "egitim": 1200
+   },
+   "sha256": "ef40469a4a271d43ff2f907097b4cb0628dabf9bd6f95a2386a1870db2aefec4"
+  },
+  "cv5_fold2.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1600,
+    "test": 400
+   },
+   "sha256": "006f474c544854d2afd0478cef9b38b35efa0074b152467271cb7908fe06987b"
+  },
+  "nested_fold2.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1200,
+    "test": 400,
+    "ic_val": 400
+   },
+   "sha256": "ae0c932e2813a69661365a26c2a52b5f57be359dfc3c59484cf32a1c2df1aafd"
+  },
+  "cv5_fold3.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1600,
+    "test": 400
+   },
+   "sha256": "0a51590533e5546747126e90dab630f55bf7fb679961306c5905ab8c861476f7"
+  },
+  "nested_fold3.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1200,
+    "test": 400,
+    "ic_val": 400
+   },
+   "sha256": "7e9130742a065614aaa59098283f4551cc4b63ea84e95b429daa42e58ed679b1"
+  },
+  "cv5_fold4.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1600,
+    "test": 400
+   },
+   "sha256": "59676a4a3c40a5805bdbdec7f2fe2fe42f9d6dd965d72f42f077a0f828493a67"
+  },
+  "nested_fold4.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1200,
+    "test": 400,
+    "ic_val": 400
+   },
+   "sha256": "8b3c487aff6b9b4e23c8cf2e684193e6ae75c9cdd549ef22633a4dbcba171f6f"
+  },
+  "cv5_fold5.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "egitim": 1600,
+    "test": 400
+   },
+   "sha256": "22078c328e9f74adc2803a11090d490a8532fc69e386317db01c8f05e1ab4c15"
+  },
+  "nested_fold5.csv": {
+   "satir": 2000,
+   "rol_sayilari": {
+    "ic_val": 400,
+    "egitim": 1200,
+    "test": 400
+   },
+   "sha256": "6175c13c71c69dfe466cd030c60542395c8adc261d795bc0aa9ac6eb35699003"
+  },
+  "lowres_k4_s0_fold1.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "069c7e52d7b48ea3b75ab37a5d161773a7647ea24e677c67b79f73d84b0a9b03"
+  },
+  "lowres_k8_s0_fold1.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "ccb6c6ab8243b596d934cdc818b32b0b4d8ba46d30155ed309d3b35dd90e5522"
+  },
+  "lowres_k16_s0_fold1.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "ef25af7b1f832054d79e12f7c8a79aa5c935d4330a9aa84bf40dcf87c2214ef2"
+  },
+  "lowres_k32_s0_fold1.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "c1abb96e8484f7d2f4436330729793ab6358c104b7a3e3db27cc19f055082848"
+  },
+  "lowres_k4_s1_fold1.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "2bfa7174b12ce156244c20ddb4a07f0404b9b5be5d33b2480aae6147c53e11ed"
+  },
+  "lowres_k8_s1_fold1.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "47a8bd8901691b2c1ee407bca13ce9117f381f0ecb23a2077859d5a32da6bada"
+  },
+  "lowres_k16_s1_fold1.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "67eaf2ef02bcb13d35e1d62e1bf883297a9c8c86b6ee7bcd05a9b3be5d33d6cd"
+  },
+  "lowres_k32_s1_fold1.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "83fb4a69e04b6f2af7a54718379d731805f2c7074ca7db3f99a029c0a09e8ea1"
+  },
+  "lowres_k4_s2_fold1.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "4a6111a6b543106d824dbe4873fb9ac3c6048f0f13c2c84aa25886122f60f9bb"
+  },
+  "lowres_k8_s2_fold1.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "fe5e224b04d0b4e95d08111d41fd60fe2f991aade0cae285c12f58fd5c5927f9"
+  },
+  "lowres_k16_s2_fold1.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "441dd257dfed56869b8454a9aa0062192d539c6cd6c2b3b7643c5feb2a4adfcf"
+  },
+  "lowres_k32_s2_fold1.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "e730d757f951545e918000053a8e002b61bea4bee97740ecdaa69de9d561321b"
+  },
+  "lowres_k4_s3_fold1.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "65d2cbdfd06d3802d21af657520a85c1fc60e998286972df87d2df56a71be6b2"
+  },
+  "lowres_k8_s3_fold1.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "bfc9a19e653a8228d8b224ea50bf27d7e51da4c12cd6921e3f522487f04a4169"
+  },
+  "lowres_k16_s3_fold1.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "556ec2b3f7a3b975215b1518ecaef5884061fc193a606c4bad970e9563dc2529"
+  },
+  "lowres_k32_s3_fold1.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "bb4e3fd4f43b17cb76d9a4f4e7ffa6ecb707893c91f25e65fe7c112ceb1dd42f"
+  },
+  "lowres_k4_s4_fold1.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "1e915379d1a8ece593394e88e60c3b4bceef3637a236d67aa81dafaf8c750f24"
+  },
+  "lowres_k8_s4_fold1.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "206ba4dff2f0dc7ec3a9ee3eb81259bce3f1683e5a8765af4440a7f13d80482e"
+  },
+  "lowres_k16_s4_fold1.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "fb267eab9b53fcf007655186fe8545a5a592c740f171359f37605c4c0941e08a"
+  },
+  "lowres_k32_s4_fold1.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "aec8a0362b4ceec5b6c56f33df77e8a9212c2f5d3ea085bf3845827c59645b09"
+  },
+  "lowres_k4_s0_fold2.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "1836847a5926a1a359cab611967d562175159d8f39f77a06d47bcb9074038332"
+  },
+  "lowres_k8_s0_fold2.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "7d1dae601ecc47f34bc288e2ab3e65cba0c3fac0ea8ef0be2226895c9b7a7de5"
+  },
+  "lowres_k16_s0_fold2.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "05187f9089053fbf13d5c4ff33ef623bbdc65b5253589f200fb7c580af37e0fe"
+  },
+  "lowres_k32_s0_fold2.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "d7ef21cdf5cf37e1b7f27b30b650ee7ca8409262eeb1cc9eac1d719639d6f24c"
+  },
+  "lowres_k4_s1_fold2.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "94ead7ce83ce02d89842ea960aa29a5b85a24c60b72599d213df34c8b59306ec"
+  },
+  "lowres_k8_s1_fold2.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "16f0975de32e71b99ac5125fa0b191b877654e8d095342e23ccca56e57002475"
+  },
+  "lowres_k16_s1_fold2.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "80e7564853d4a77fc2164226397c94a99185fe5e74ed31cc63866063110aca5d"
+  },
+  "lowres_k32_s1_fold2.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "75fba86c7ccdfc5e7ab17baf881cbf8b50d9b10b3248cb6b6f8828e0c5aeafb5"
+  },
+  "lowres_k4_s2_fold2.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "65f89e5259880a84b5abbcbe162817980b8ec7ffa13d11aae13b638105fdf0a6"
+  },
+  "lowres_k8_s2_fold2.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "d6da7ab66542eea478063bafaa43ac6440cfd1ec123609605ed491f268639c34"
+  },
+  "lowres_k16_s2_fold2.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "48801fd1d6921a386105fe79a3dc484c6c1a2663ed3f3773ef82e9b20acfaa74"
+  },
+  "lowres_k32_s2_fold2.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "e56a6040ee0eaf9cf379d885f2f9dd2ab68f39032baef207c431f8013ca56131"
+  },
+  "lowres_k4_s3_fold2.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "525eaaeb04851fa6d4ece513881fb0ee37f0069d516c8da9fc6c1bad6fa670c9"
+  },
+  "lowres_k8_s3_fold2.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "a7111421c241364e9c7e8257b6881aa0c7e340f212ffc5c62e2720bd51e47f6e"
+  },
+  "lowres_k16_s3_fold2.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "612c0d786fb56d2887364cf654248b975ff4810cd06eab50a10cb859a5de6bdf"
+  },
+  "lowres_k32_s3_fold2.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "b5d53fad0e811e2f2d2cc7e8858e5f59f4dc4426f7e44ea91d58f232d40e36dd"
+  },
+  "lowres_k4_s4_fold2.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "aacfb6198ef5bf55db8eec52189fcf0bfefea98158cb21eeb1f478ee4c57f22b"
+  },
+  "lowres_k8_s4_fold2.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "020f5cb4e02de352923604edba36aa8c500df6eee2d72609823bbe2dcedb47a2"
+  },
+  "lowres_k16_s4_fold2.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "4417d04b94dce76ae5490efd9ea1ccb1bb9ad5eee46d1b81cba6ed6675b55f31"
+  },
+  "lowres_k32_s4_fold2.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "ac1e210c1babf13b6b01597cfdf744f67d15129dfdd76239ef0280ef562fe844"
+  },
+  "lowres_k4_s0_fold3.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "bb630ed93ec842b1232ba5eb4e1a0523b7aa2ce5f7d070da143c71eb0b423818"
+  },
+  "lowres_k8_s0_fold3.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "568f91b5e7da5f1a1a3741e1eb8dd26bb962b1bcaf521ee96d17ba7cb38bb8d4"
+  },
+  "lowres_k16_s0_fold3.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "8ffe7db00706ea1c1e52e3ddd29cd9c62f520343b356d3df9fb7a6a0522e46de"
+  },
+  "lowres_k32_s0_fold3.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "170f5edc6ac9f51cd5435b42791e9703e2ae5c14660c17876abb0b2193c350ee"
+  },
+  "lowres_k4_s1_fold3.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "da739d6b3ff7bb13540c0f33be0c45aa2991336fda6f9e78fe7710d675258fa8"
+  },
+  "lowres_k8_s1_fold3.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "58fb3d218f627ed221e12adbe15cd5db756871f7b306b61181376c2259801991"
+  },
+  "lowres_k16_s1_fold3.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "706b00f6995c18fe3061b2c9f9342d03cf0c292feaaebfc584e8808be9576bcd"
+  },
+  "lowres_k32_s1_fold3.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "6d8c73f5d134963ad97cebb2cc5b5bd77fcd55c974992287dd013aa0f7fddbe0"
+  },
+  "lowres_k4_s2_fold3.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "1cd2cb442b0032a4ef7fbf915ea12d96f4e7a7281a32eee0192f1dfc00f661cf"
+  },
+  "lowres_k8_s2_fold3.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "2c3a4b1a1310c5886c0b4004f703262ac887cde8ea0c1f0a385136715e1ded82"
+  },
+  "lowres_k16_s2_fold3.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "184c63270098b545f8b0f9f3fb8dd7bcf1d27050af0944048cd3b6cdf2cdafe1"
+  },
+  "lowres_k32_s2_fold3.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "1bc59b25b63ba108a00e0205e2ee86496afa41a5b2963029345f4736b0aa8148"
+  },
+  "lowres_k4_s3_fold3.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "4acf0ea1a0f6cb786dd1fc3c631b9492ad2f61a7d97043d4c17d67bdcecc5091"
+  },
+  "lowres_k8_s3_fold3.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "c36b17a49bd3466230a44767511f25d83642fcb4cfa3d2d3ac314edff7376bee"
+  },
+  "lowres_k16_s3_fold3.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "e790f451bf5fb7f265a467f2d5438ba32a10a8bd714a41306e489f63d8ca3746"
+  },
+  "lowres_k32_s3_fold3.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "950e7601b50d32aa766d480aa6472c04b529ed0844981e44b6c9a9516ad17f96"
+  },
+  "lowres_k4_s4_fold3.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "ddc3862926e3ad6373496a51ab91a77acb55e22c143f5aee7ec47e76a841ca38"
+  },
+  "lowres_k8_s4_fold3.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "94fffda07b95e885e94990c9446b8e63bf7c16520c2dfabbd7196454c258a99b"
+  },
+  "lowres_k16_s4_fold3.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "f00185bcf996b428d1b27ededcca21f83895d953ccd8e4db24cb241538e09fec"
+  },
+  "lowres_k32_s4_fold3.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "95b9b0cac568f2d7b6ff8ae34c2ca91c1e752bb6bc300d5778dcdf58bb7c63ad"
+  },
+  "lowres_k4_s0_fold4.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "b3b6aa21c105d9d7424bfc732f4fc8752d33377a9755ff32b3e38413810314e8"
+  },
+  "lowres_k8_s0_fold4.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "a48352bb654e750c66c1f5c68e10e2162acfcf3b8469d5a36d7aba4b2fbf0695"
+  },
+  "lowres_k16_s0_fold4.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "ed30fafbbf4e8ab2d7d45c39a001872f80cd0245dd39ccba7b5bf9f6269b3f15"
+  },
+  "lowres_k32_s0_fold4.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "73d97657ba99b76dbe6faf1664fd4ab4f481a877fff67ce172a8df20be8d1549"
+  },
+  "lowres_k4_s1_fold4.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "5f591acd31a3e3f2f29e0e26a4aaffc4d22444448f27a17c5b3ac5d5ae31c10f"
+  },
+  "lowres_k8_s1_fold4.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "6fa3718216f6b6c180306d5ba58556770805c89b6511c97c37219b6b9fe923c7"
+  },
+  "lowres_k16_s1_fold4.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "bd376ed6fef8a686fbc4fb2ef8f44c611eae865886418b29af5dc649a0cecd14"
+  },
+  "lowres_k32_s1_fold4.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "b6c9ee4d3a356a24a426ef0a241f336c250b5d8172ad2466b2c2e7561889112e"
+  },
+  "lowres_k4_s2_fold4.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "d14aea3ad28ea562a7a77e7eaf84f0275c4228797e8ccb6fc6a399a9263bdfe4"
+  },
+  "lowres_k8_s2_fold4.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "0a88ebc3d36af354762ec5e8398e6754dabb0c4767dcb858a1bde4b2d8032c94"
+  },
+  "lowres_k16_s2_fold4.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "3181b83fde66cbc7b71f9d441aaf76c7214676e43341280abce1e9adf92914c0"
+  },
+  "lowres_k32_s2_fold4.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "9dbe6a03770224608dae18cb3391928e4fbc5464a0045e64c403ac0b155e948b"
+  },
+  "lowres_k4_s3_fold4.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "f9471c1ec930e4e9fcba9d6677054107aa1641bf87fc324daa86fcff462e0da7"
+  },
+  "lowres_k8_s3_fold4.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "866da719aa43af70e3e98c2fb41b1ee51a5413d36ccf2ea20b492119b83343d4"
+  },
+  "lowres_k16_s3_fold4.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "59337a3fd46b5d743edfd630631a9e3c276c0dd897f18807eb35c2a8bef0407e"
+  },
+  "lowres_k32_s3_fold4.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "9060f1acd08f8f5d3fa7df3240bf804cf05246fe2c0abf3d13f5992943832eb6"
+  },
+  "lowres_k4_s4_fold4.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "e03900531248ce3dfd90d83e227aa0370171fd07a621be734fe846c6983b122a"
+  },
+  "lowres_k8_s4_fold4.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "01e4aa06eebc7bd42857be07a5d6502bf5bfbfe91fe34fddebf49e6bf351f2c6"
+  },
+  "lowres_k16_s4_fold4.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "a3834ec1d36a2ec93c4cc6d8c5ad6b0e22c6f2e2835f2e10feed7a615fdce3bb"
+  },
+  "lowres_k32_s4_fold4.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "999a7406132b79385f1e7ec9123275a256dc991629742f3318e8bbf398d6c24a"
+  },
+  "lowres_k4_s0_fold5.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "78d542ee6c4950113e97f8c5e29d76549dab00267aba2acf4208930f33bfdbe6"
+  },
+  "lowres_k8_s0_fold5.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "2eff2afe14703fa4db5311c471eb6eff69f6b405c60632f9e909064ac699eb10"
+  },
+  "lowres_k16_s0_fold5.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "6f339ed10267066240bfca00fd978e4e55ea5dbe4c73695fbd7b23e2db6cea1f"
+  },
+  "lowres_k32_s0_fold5.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "a7596db4ff2c9d161d04a26269f040d76666e5452e385caa85b381b15a5815f3"
+  },
+  "lowres_k4_s1_fold5.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "10ce122eb1472442aa64a9180849a24f5a47060be8678175d22aabec3373dbd6"
+  },
+  "lowres_k8_s1_fold5.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "656d8fe5aaa37f8b02559902c4db53057a0d601aeac9573c19a57c9c4f4e4d79"
+  },
+  "lowres_k16_s1_fold5.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "1bfdd9c167dbe1ac5205fbcd9fff863d15f76c7f4f1f8f33ec3d94e59f90a3f7"
+  },
+  "lowres_k32_s1_fold5.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "2cfa5659fbfe8584618e14b6c34cd2c49bd66323e6ce5da05e9a2b99db44436d"
+  },
+  "lowres_k4_s2_fold5.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "c2b79376cef74034794460cd0cd1f371c08abfb0901cbabdd384944fd7cd7eb2"
+  },
+  "lowres_k8_s2_fold5.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "beeb72044114429e39d97a385b8b00237bf03375f7f6f28dcb4a2d0cfbaff3e0"
+  },
+  "lowres_k16_s2_fold5.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "aba111a62bd2932f668341090862d74e018e5c2d780dcdaa56ade882f8d45240"
+  },
+  "lowres_k32_s2_fold5.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "50c53473967cc1f5535ad60d521202de77203e6fbdf897ba347c01741e5ed3e3"
+  },
+  "lowres_k4_s3_fold5.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "e3bb1b7fc03b3ef7caf1699dc6b622fd6eb629f0c40f8d5606652561389fe8f7"
+  },
+  "lowres_k8_s3_fold5.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "6ce090f9b0ea26adfddd3fca027f0b0d06c4d1d14b80352be745c1f7603d8df5"
+  },
+  "lowres_k16_s3_fold5.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "6c3fec348e06022112e6366a252dcb5abd8e7f8bec1da49ceb9f5411a9a21442"
+  },
+  "lowres_k32_s3_fold5.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "aa21b684d813932f4f447dd2f3679df8cda0b134f99045b7dce75d5ccbce0dce"
+  },
+  "lowres_k4_s4_fold5.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "cead826a719b281f4f41eba576bb999c75169602da93ae77b3fb331c17b1d4e5"
+  },
+  "lowres_k8_s4_fold5.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "0bd8d59a135fd5ce9e6929be3b4f666318b5739425eb2b53afd07aa928260609"
+  },
+  "lowres_k16_s4_fold5.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "84d988dd9139c1e561bcb253ef8f3c2746e4d64caba51856ea34e39455c748fc"
+  },
+  "lowres_k32_s4_fold5.csv": {
+   "satir": 1600,
+   "rol_sayilari": {
+    "egitim": 1600
+   },
+   "sha256": "b9b2507789c6540fdc9a781074a79d865743bc7297425c69aa7f25e8ebcdc0d9"
+  },
+  "lowres_k4_s0_dev.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "012eb5536c2ee56947cc84c7a6fbdc341b47a899e59a5afd461f1be0d62ac86d"
+  },
+  "lowres_k8_s0_dev.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "6a5eebcaffd78cf149f0b71913f7ad3a1435c2e0b3c706f95cb4b9cb28c1cc86"
+  },
+  "lowres_k16_s0_dev.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "3ee01f48e6052b40cdac10fd57d502506dc2bfcd51723b3300708d7b53ee068e"
+  },
+  "lowres_k4_s1_dev.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "55e07cb0d66d401dbc8d181505ed019a2245ff96bd1bfe5c101ca6d42f9afb0d"
+  },
+  "lowres_k8_s1_dev.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "c7b6addaea4138699e8ff18b80222fb5a97f3ef485c02860a89d5de066719ea8"
+  },
+  "lowres_k16_s1_dev.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "a17150dbe77f348070bc897b32d84b52602a6ccc7be69b56cdac7ab65e3d23ee"
+  },
+  "lowres_k4_s2_dev.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "912d3f1989ff89dbc970e8676220e08a86deeda58aed1abc352151fc1099fa0e"
+  },
+  "lowres_k8_s2_dev.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "7b23908f6c64f84de5b892c5843f18eef2ea2917a25ac2f9d320d69a7481a567"
+  },
+  "lowres_k16_s2_dev.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "4efed33ae127d3510878ab7ee6640045a271a62946d00a5ce1db35ff2d3a7699"
+  },
+  "lowres_k4_s3_dev.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "0134f89c6c087194e69f50dab270343f1c2090ad98ccdfcfbd6c1e47d3d39fce"
+  },
+  "lowres_k8_s3_dev.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "9796dda8e78b9ededd9339db0898848d8d384bf2bd662bdb8288cbdce138db69"
+  },
+  "lowres_k16_s3_dev.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "45ad74d5392d1f7db0fde092d4c0f8c91be280dc976b631fd5863d74d3382b8d"
+  },
+  "lowres_k4_s4_dev.csv": {
+   "satir": 200,
+   "rol_sayilari": {
+    "egitim": 200
+   },
+   "sha256": "1d398e9c1062cef5361d0dddfddefe376507dcea67bc5a1132f3752152acdeab"
+  },
+  "lowres_k8_s4_dev.csv": {
+   "satir": 400,
+   "rol_sayilari": {
+    "egitim": 400
+   },
+   "sha256": "f7333a14dd687497824853e509e245edfd374f435c2e60898f77d2e2ea00fc6b"
+  },
+  "lowres_k16_s4_dev.csv": {
+   "satir": 800,
+   "rol_sayilari": {
+    "egitim": 800
+   },
+   "sha256": "79a5f658518cd66d4e3b401b12d61652c9f2f9b7db9a30b1dc9f06b06cb979b4"
+  }
+ }
+}

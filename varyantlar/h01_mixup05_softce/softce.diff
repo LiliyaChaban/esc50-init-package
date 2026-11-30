@@ -1,0 +1,11 @@
+--- a/src/traintest.py
++++ b/src/traintest.py
+@@ -126,7 +126,7 @@
+             with autocast():
+                 audio_output = audio_model(audio_input)
+                 if isinstance(loss_fn, torch.nn.CrossEntropyLoss):
+-                    loss = loss_fn(audio_output, torch.argmax(labels.long(), axis=1))
++                    loss = loss_fn(audio_output, labels)
+                 else:
+                     loss = loss_fn(audio_output, labels)
+ 

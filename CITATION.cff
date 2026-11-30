@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "AST-P vs EAT-AS2M initialization on ESC-50 with few labels: code and pre-registration"
+authors:
+  - family-names: Chaban
+    given-names: Liliia
+    orcid: "https://orcid.org/0009-0008-6403-4409"
+    affiliation: "Department of Software Engineering, Ostim Technical University"
+  - family-names: Asil
+    given-names: Ufuk
+    orcid: "https://orcid.org/0000-0001-6769-2097"
+    affiliation: "Department of Software Engineering, Ostim Technical University"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Veri-Verimli Çevresel Ses Sınıflandırma: ESC-50'de Sabit Tarif Altında Ön-Eğitimli Başlatma Paketlerinin Kontrollü Kıyası"
+  authors:
+    - family-names: Chaban
+      given-names: Liliia
+    - family-names: Asil
+      given-names: Ufuk
+  year: 2026
+  notes: "Manuscript"

@@ -1,0 +1,16 @@
+{
+  "hedef": "rakip/ast/pretrained_models/audioset_10_10_0.4593.pth",
+  "hf_repo": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "hf_rev": "f826b80d28226b62986cc218e5cec390b1096902",
+  "hf_dosya_sha256": "ae0c1e2ad4e1381d851fa9bf298ba13ebc9c5a914cdee2dbe427a6583869924d",
+  "hf_eksik_anahtarlar_kullanilmayan": [
+    "module.v.head.bias",
+    "module.v.head.weight",
+    "module.v.head_dist.bias",
+    "module.v.head_dist.weight"
+  ],
+  "hf_tensor_parmakizi": "ee86fe1c67dbf1deb73f98d1d1cfd085d6fbd4490ccc7fd1e30fe8bbf1cb5c86",
+  "kaynak": "hf-ters-donusum (yedek; Dropbox erisilemedi)",
+  "dosya_sha256": "94a55347dd4e6311c9e4f82d7ae40a76dd086679a4d7c72cec5a3dd4463a7d29",
+  "boyut_bayt": 346426519
+}

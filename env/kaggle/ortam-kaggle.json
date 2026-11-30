@@ -1,0 +1,72 @@
+{
+  "zaman": "2026-10-09T09:57:41",
+  "makine": "b015f2dc7725",
+  "os": "Linux 6.18.48+ (x86_64)",
+  "python": "3.13.15",
+  "python_yolu": "/usr/bin/python3",
+  "gpu": {
+    "nvidia_smi": true,
+    "gpular": [
+      {
+        "ad": "Tesla T4",
+        "bellek_mb": 15360,
+        "kullanilan_mb": 3,
+        "kullanim_yuzde": 0
+      },
+      {
+        "ad": "Tesla T4",
+        "bellek_mb": 15360,
+        "kullanilan_mb": 3,
+        "kullanim_yuzde": 0
+      }
+    ],
+    "surucu": "580.178.04",
+    "cuda_surucu": null
+  },
+  "torch": {
+    "kurulu": true,
+    "surum": "2.11.0+cu128",
+    "cuda_derlenmis": "12.8",
+    "cuda_kullanilabilir": true,
+    "cihazlar": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "mps": false
+  },
+  "kaynak": {
+    "ram_gb": 31.3,
+    "ram_bos_gb": 29.5,
+    "disk_bos_gb": 19.5
+  },
+  "paketler": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "torchaudio": "2.11.0+cu128",
+    "transformers": "5.16.1",
+    "datasets": "4.8.5",
+    "peft": "0.20.0",
+    "timm": "0.4.5",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "catboost": "1.2.10",
+    "sklearn": "1.6.1",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "sentence_transformers": "5.7.0"
+  },
+  "araclar": {
+    "git": true,
+    "uv": true,
+    "conda": false,
+    "pip": true,
+    "ssh": true,
+    "nvcc": true,
+    "docker": false
+  },
+  "karar": {
+    "cikis_kodu": 0,
+    "ozet": "GPU kullanılabilir — GPU-sınıfı işler burada koşabilir"
+  }
+}

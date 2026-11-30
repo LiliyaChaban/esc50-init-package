@@ -1,0 +1,9 @@
+{
+  "_doc": "Numbers reported in the paper (Table 3, Figure 1). tools/check_numbers.py recomputes them from sonuclar/k5-analiz.json. Accuracy in %, differences in percentage points (pp).",
+  "test_k5": {
+    "4":  {"ast_p_mean": 78.45, "ast_p_sd": 0.56, "eat_as2m_mean": 86.68, "eat_as2m_sd": 0.21, "D_pp": 8.23, "ci95_pp": [7.09, 9.38], "p": 0.0010, "p_holm": 0.0031, "fold_pairs_positive": 15},
+    "8":  {"ast_p_mean": 89.53, "ast_p_sd": 0.84, "eat_as2m_mean": 93.93, "eat_as2m_sd": 0.21, "D_pp": 4.40, "ci95_pp": [2.47, 6.33], "p": 0.0102, "p_holm": 0.0175, "fold_pairs_positive": 15},
+    "16": {"ast_p_mean": 93.27, "ast_p_sd": 0.45, "eat_as2m_mean": 96.05, "eat_as2m_sd": 0.10, "D_pp": 2.78, "ci95_pp": [1.66, 3.91], "p": 0.0087, "p_holm": 0.0175, "fold_pairs_positive": 15}
+  },
+  "replication_full_data_ast_p": 95.20
+}
