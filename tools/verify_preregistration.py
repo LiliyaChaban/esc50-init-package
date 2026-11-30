@@ -30,6 +30,21 @@ def sha(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def variants(data: bytes):
+    """The bytes as checked out, plus both line-ending forms.
+
+    Some records were written on Windows with CRLF line endings; git may
+    normalise them to LF on checkout. Trying both forms keeps the check
+    byte-exact for whichever form was hashed.
+    """
+    lf = data.replace(b"\r\n", b"\n")
+    seen = []
+    for v in (data, lf, lf.replace(b"\n", b"\r\n")):
+        if v not in seen:
+            seen.append(v)
+    return seen
+
+
 def load_evidence() -> dict[str, dict]:
     ev: dict[str, dict] = {}
     for p in sorted(PREREG.glob("ONKAYIT-*kanit.json")):
@@ -58,11 +73,12 @@ def main() -> int:
                 print(f"  MISSING  {rel}")
                 failures += 1
                 continue
-            data = path.read_bytes()
             how = None
-            if sha(data) == expected:
+            forms = variants(path.read_bytes())
+            if any(sha(d) == expected for d in forms):
                 how = "unchanged"
             else:
+                data = forms[0]
                 card = path.stem
                 for rec in evidence.get(card, []):
                     old = data[: rec["onek_bayt"]] + base64.b64decode(rec["eski_kuyruk_b64"])
@@ -71,7 +87,7 @@ def main() -> int:
                         break
                 if how is None:
                     for n in prefixes:
-                        if sha(data[:n]) == expected:
+                        if any(sha(d[:n]) == expected for d in forms):
                             how = f"first {n} B intact, later sections appended"
                             break
             if how:
